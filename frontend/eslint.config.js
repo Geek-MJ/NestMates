@@ -27,4 +27,14 @@ export default [
     files: ['*.config.js'],
     languageOptions: { globals: globals.node },
   },
+  {
+    files: ['**/*.test.js'],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+        describe: 'readonly',
+        it: 'readonly',
+      },
+    },
+  },
 ];

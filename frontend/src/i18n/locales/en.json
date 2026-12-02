@@ -346,7 +346,15 @@
     "completed": "Task marked as done.",
     "emptyTitle": "No tasks yet",
     "empty": "Add a chore, choose who does it and set a due date.",
+    "emptyFilterTitle": "No tasks for this filter",
+    "emptyFilter": "Nothing is assigned that way. Choose another person, or show every task.",
     "listTitle": "Household tasks",
+    "filterLabel": "Show",
+    "filters": {
+      "all": "All tasks",
+      "mine": "My tasks",
+      "unassigned": "Unassigned"
+    },
     "meta": "{{assignee}} · due {{date}} · {{status}}",
     "status": {
       "TODO": "To do",

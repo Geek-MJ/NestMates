@@ -61,6 +61,7 @@ function googleTranslator(apiKey) {
   };
 
   return {
+    prepare: client,
     async translate(text, target) {
       const api = await client();
       const [translation, response] = await api.translate(text, { to: target, format: 'text' });
@@ -90,11 +91,13 @@ export function createTranslationService({
   apiKey = '',
   translate = null,
   detect = null,
+  prepare = null,
   timeoutMs = TRANSLATION_TIMEOUT_MS,
 } = {}) {
   const google = !translate && !detect && apiKey ? googleTranslator(apiKey) : null;
   const call = translate ?? google?.translate ?? null;
   const detectCall = detect ?? google?.detect ?? null;
+  const prepareCall = prepare ?? google?.prepare ?? null;
   let warned = false;
 
   function warnOnce() {
@@ -105,6 +108,18 @@ export function createTranslationService({
     });
   }
 
+  // Load the provider while the process starts. The first message of a session
+  // then spends the timeout on the request itself, not on importing the SDK.
+  if (prepareCall) {
+    prepareCall().catch((error) => {
+      logger.warn('translation.prepare_failed', { error: serializeError(error) });
+    });
+  }
+
+  async function ensureReady() {
+    if (prepareCall) await prepareCall();
+  }
+
   return {
     isConfigured: Boolean(call || detectCall),
     async detectSource(text) {
@@ -113,6 +128,7 @@ export function createTranslationService({
         return null;
       }
       try {
+        await ensureReady();
         if (detectCall) {
           return languageFromDetection(await withTimeout(detectCall(text), timeoutMs));
         }
@@ -129,6 +145,7 @@ export function createTranslationService({
         return null;
       }
       try {
+        await ensureReady();
         const result = await withTimeout(call(text, targetLanguage), timeoutMs);
         const translatedText = typeof result?.text === 'string' ? result.text : '';
         if (!translatedText.trim()) return null;
