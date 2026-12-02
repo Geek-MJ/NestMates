@@ -3,6 +3,31 @@
 ### LINK: https://nest-mates.vercel.app/
 NestMates is a bilingual household management application developed as a Software Engineering project at ESILV. It is for people who share a home. Expenses, a calendar, documents, tasks and chat live in the same application, with a French and English interface.
 
+## Project links
+
+| Component | Access |
+| --- | --- |
+| Live frontend (Vercel) | [NestMates](https://nest-mates.vercel.app/) |
+| Frontend source | [React application](frontend/) |
+| Live backend (Render) | [API health check](https://nestmates-api.onrender.com/api/health) |
+| Backend source | [Express server](server/) |
+| API implementation | [Feature modules](server/src/modules/) |
+| Database (MongoDB Atlas) | [Mongoose schemas and models](server/src/models/) |
+| Database setup | [Example server configuration](server/.env.example) |
+| Business requirements | [BRD](NestMates_BRD.docx) |
+| Software requirements | [SRS](NestMates_SRS.docx) |
+| Software design | [SDD](NestMates_SDD.docx) |
+
+The hosted database is private by design. Its schema is available in the repository; local development instructions below allow evaluation with an independent MongoDB database and sample data.
+
+```mermaid
+flowchart LR
+    U[Browser] --> F[React / Vite on Vercel]
+    F <-->|REST and Socket.IO| B[Express on Render]
+    B <-->|Mongoose and GridFS| D[(MongoDB Atlas)]
+    B <-->|Translation| T[Google Cloud Translation]
+```
+
 ## Demo
 
 https://github.com/user-attachments/assets/368dc7d7-fdf2-405f-97aa-33f0bcb56c76
