@@ -20,14 +20,6 @@ NestMates is a bilingual household management application developed as a Softwar
 
 The hosted database is private by design. Its schema is available in the repository; local development instructions below allow evaluation with an independent MongoDB database and sample data.
 
-```mermaid
-flowchart LR
-    U[Browser] --> F[React / Vite on Vercel]
-    F <-->|REST and Socket.IO| B[Express on Render]
-    B <-->|Mongoose and GridFS| D[(MongoDB Atlas)]
-    B <-->|Translation| T[Google Cloud Translation]
-```
-
 ## Demo
 
 https://github.com/user-attachments/assets/368dc7d7-fdf2-405f-97aa-33f0bcb56c76
@@ -41,6 +33,16 @@ The project was written by the group ESILV-4-A4-PAR-ST-CDOF2, with Professor RIA
 A person registers, logs in, and either creates a household or joins one with an invitation code. Members of that household share expenses, including a debt balance and settlements, a calendar, documents, and tasks. Chat is real-time. The interface can be switched between French and English.
 
 A chat message stays in the language it was written in. If that language is French or English and it is not the reader's profile language, the message offers a translation of that same message. "See original" puts the original text back without another request. Translation is not applied when the message is sent, and it does not create a second message.
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    U[Browser] --> F[React / Vite on Vercel]
+    F <-->|REST and Socket.IO| B[Express on Render]
+    B <-->|Mongoose and GridFS| D[(MongoDB Atlas)]
+    B <-->|Translation| T[Google Cloud Translation]
+```
 
 ## Tech Stack
 
