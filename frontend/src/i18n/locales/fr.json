@@ -346,7 +346,15 @@
     "completed": "Tâche marquée comme faite.",
     "emptyTitle": "Aucune tâche pour le moment",
     "empty": "Ajoutez une tâche, choisissez qui s’en charge et une date d’échéance.",
+    "emptyFilterTitle": "Aucune tâche pour ce filtre",
+    "emptyFilter": "Rien n’est assigné de cette façon. Choisissez une autre personne, ou affichez toutes les tâches.",
     "listTitle": "Tâches de la colocation",
+    "filterLabel": "Afficher",
+    "filters": {
+      "all": "Toutes les tâches",
+      "mine": "Mes tâches",
+      "unassigned": "Non assignées"
+    },
     "meta": "{{assignee}} · échéance {{date}} · {{status}}",
     "status": {
       "TODO": "À faire",

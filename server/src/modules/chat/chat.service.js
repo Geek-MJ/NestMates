@@ -81,20 +81,31 @@ export async function translateExistingMessage({ householdId, messageId, body, t
   const message = await Message.findOne({ _id: messageId, householdId });
   if (!message) throw notFound('MESSAGE_NOT_FOUND', 'Message not found');
 
-  const sourceLanguage = message.sourceLang === 'en' || message.sourceLang === 'fr' ? message.sourceLang : null;
+  let sourceLanguage = message.sourceLang === 'en' || message.sourceLang === 'fr' ? message.sourceLang : null;
+  const missedOnSend = !sourceLanguage;
+  if (missedOnSend) {
+    // The first request of a cold process can miss detection. Recover it here
+    // so that message can still be translated like the ones sent after it.
+    sourceLanguage = await translation.detectSource(message.originalText);
+    if (sourceLanguage) message.sourceLang = sourceLanguage;
+  }
   if (!sourceLanguage) {
+    if (message.isModified()) await message.save();
     throw badRequest('UNKNOWN_SOURCE_LANGUAGE', 'The message language is not available for translation');
   }
   if (sourceLanguage === targetLanguage) {
+    if (message.isModified()) await message.save();
     throw validationError([{ field: 'targetLanguage', code: FIELD_ERRORS.INVALID_FORMAT }]);
   }
 
   if (message.translatedLang === targetLanguage && message.translatedText) {
+    if (message.isModified()) await message.save();
     return translationView(message, targetLanguage);
   }
 
   const translated = await translation.translateTo(message.originalText, targetLanguage);
   if (!translated?.translatedText) {
+    if (message.isModified()) await message.save();
     throw serviceUnavailable('TRANSLATION_UNAVAILABLE', 'Translation is unavailable right now');
   }
 

@@ -278,6 +278,49 @@ describe('household chat', () => {
     assert.equal(anonymous.status, 401);
   });
 
+  it('recovers a message whose language was missed when it was sent', async () => {
+    const home = await createSharedHousehold(server.request, 2);
+    const missed = await Message.create({
+      householdId: home.household.id,
+      senderId: home.roster[0].id,
+      originalText: 'Hello',
+      sourceLang: null,
+      translatedText: null,
+      translatedLang: null,
+    });
+
+    const sameLanguage = await server.request(
+      'POST',
+      `/households/${home.household.id}/messages/${missed.id}/translate`,
+      { token: home.accounts[0].token, body: { targetLanguage: 'en' } },
+    );
+    assert.equal(sameLanguage.status, 400);
+    assert.equal(translateCalls, 0);
+    const repaired = await Message.findById(missed.id).lean();
+    assert.equal(repaired.originalText, 'Hello');
+    assert.equal(repaired.sourceLang, 'en');
+    assert.equal(repaired.translatedText, null);
+
+    const french = await server.request(
+      'POST',
+      `/households/${home.household.id}/messages/${missed.id}/translate`,
+      { token: home.accounts[1].token, body: { targetLanguage: 'fr' } },
+    );
+    assert.equal(french.status, 200);
+    assert.equal(french.body.originalText, 'Hello');
+    assert.equal(french.body.translatedText, 'FR:Hello');
+    assert.equal(french.body.sourceLanguage, 'en');
+    assert.equal(translateCalls, 1);
+
+    const again = await server.request(
+      'POST',
+      `/households/${home.household.id}/messages/${missed.id}/translate`,
+      { token: home.accounts[1].token, body: { targetLanguage: 'fr' } },
+    );
+    assert.equal(again.status, 200);
+    assert.equal(translateCalls, 1);
+  });
+
   it('leaves the original message unchanged when translation fails', async () => {
     const home = await createSharedHousehold(server.request);
     const socket = await open(home.accounts[0].token);

@@ -19,11 +19,18 @@ function viewerLanguage(language) {
   return base === 'en' || base === 'fr' ? base : null;
 }
 
+function knownLanguage(value) {
+  return value === 'en' || value === 'fr' ? value : null;
+}
+
 function MessageCard({ message, mine, householdId, language }) {
   const { t, i18n } = useTranslation();
-  const source = message.sourceLang === 'en' || message.sourceLang === 'fr' ? message.sourceLang : null;
+  const [learnedSource, setLearnedSource] = useState(null);
+  const source = knownLanguage(message.sourceLang) ?? learnedSource;
   const target = viewerLanguage(language);
-  const canTranslate = Boolean(source && target && source !== target);
+  // A missing source is still eligible: the first message of a cold session can
+  // arrive before detection finished, and the translate request recovers it.
+  const canTranslate = Boolean(target && source !== target);
   const [view, setView] = useState({ mode: 'original', translatedText: '' });
 
   async function translate() {
@@ -34,12 +41,20 @@ function MessageCard({ message, mine, householdId, language }) {
         `/households/${householdId}/messages/${message.id}/translate`,
         { targetLanguage: target },
       );
+      const detected = knownLanguage(data?.sourceLanguage);
+      if (detected) setLearnedSource(detected);
       if (!data?.translatedText || data.originalText !== message.originalText) {
         setView({ mode: 'error', translatedText: '' });
         return;
       }
       setView({ mode: 'translated', translatedText: data.translatedText });
-    } catch {
+    } catch (error) {
+      const sameLanguage = error?.details?.fields?.some((field) => field.field === 'targetLanguage');
+      if (sameLanguage && target) {
+        setLearnedSource(target);
+        setView({ mode: 'original', translatedText: '' });
+        return;
+      }
       setView({ mode: 'error', translatedText: '' });
     }
   }

@@ -14,7 +14,9 @@ import useDocumentTitle from '../../hooks/useDocumentTitle.js';
 import { useApiResource } from '../../hooks/useApiResource.js';
 import { fieldMessage, personName } from '../../utils/fields.js';
 import { formatDateOnly } from '../../utils/format.js';
+import { filterTasksByAssignee } from './filterTasks.js';
 import styles from '../module.module.css';
+import local from './TasksPage.module.css';
 
 const EMPTY = { title: '', assigneeId: '', dueDate: '' };
 
@@ -29,6 +31,7 @@ export default function TasksPage() {
   const [saving, setSaving] = useState(false);
   const [success, setSuccess] = useState('');
   const [updatingId, setUpdatingId] = useState(null);
+  const [assigneeFilter, setAssigneeFilter] = useState('all');
 
   useDocumentTitle(t('pages.tasks.title'));
 
@@ -45,6 +48,7 @@ export default function TasksPage() {
   const { status, data, error, retry } = useApiResource(load);
   const members = data?.members ?? [];
   const tasks = data?.tasks ?? [];
+  const visibleTasks = filterTasksByAssignee(tasks, assigneeFilter, user.id);
 
   function openForm() {
     setForm({ ...EMPTY, assigneeId: user.id, dueDate: '' });
@@ -132,8 +136,30 @@ export default function TasksPage() {
             <h2 id="tasks-title" className={styles.sectionTitle}>
               {t('tasksPage.listTitle')}
             </h2>
-            <ul className={styles.list}>
-              {tasks.map((task) => (
+            <div className={local.filter}>
+              <SelectField
+                label={t('tasksPage.filterLabel')}
+                value={assigneeFilter}
+                onChange={(event) => setAssigneeFilter(event.target.value)}
+              >
+                <option value="all">{t('tasksPage.filters.all')}</option>
+                <option value="mine">{t('tasksPage.filters.mine')}</option>
+                {members.map((member) => (
+                  <option key={member.id} value={member.id}>
+                    {member.name}
+                  </option>
+                ))}
+                <option value="unassigned">{t('tasksPage.filters.unassigned')}</option>
+              </SelectField>
+            </div>
+            {visibleTasks.length === 0 ? (
+              <>
+                <h3 className={styles.sectionTitle}>{t('tasksPage.emptyFilterTitle')}</h3>
+                <p className={styles.hint}>{t('tasksPage.emptyFilter')}</p>
+              </>
+            ) : (
+              <ul className={styles.list}>
+                {visibleTasks.map((task) => (
                 <li key={task.id} className={styles.row}>
                   <Checkbox
                     label={task.title}
@@ -151,8 +177,9 @@ export default function TasksPage() {
                     </span>
                   </div>
                 </li>
-              ))}
-            </ul>
+                ))}
+              </ul>
+            )}
           </section>
         )}
       </ResourceState>
