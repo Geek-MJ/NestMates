@@ -4,7 +4,7 @@ COPY frontend/package*.json ./
 RUN npm ci --no-audit --no-fund
 COPY frontend/ .
 RUN VITE_API_URL= npm run build
-FROM nginxinc/nginx-unprivileged:1.29-alpine@sha256:8059701048a6cc7d64e8ab2812a44be70161bfa9ecfc01d69e95b8ff2a648705
+FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:f5116ed4606f3eb015dd4a8e28cb9b351476dc0ad4bc6e9f93b19cec130cdf03
 ARG GIT_SHA
 LABEL org.opencontainers.image.source="https://github.com/Geek-MJ/NestMates" org.opencontainers.image.revision=$GIT_SHA
 COPY --from=build /app/dist /usr/share/nginx/html
