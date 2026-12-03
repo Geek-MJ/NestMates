@@ -4,7 +4,11 @@ on:
     branches: [devops-usecase]
     paths:
       - .github/workflows/devops-delivery.yml
-      - devops/**
+      - devops/*.Dockerfile
+      - devops/compose.yaml
+      - devops/nginx.conf
+      - devops/mongo/**
+      - devops/scripts/**
       - server/**
       - frontend/**
       - .dockerignore
@@ -14,18 +18,29 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-24.04
+    services:
+      mongodb:
+        image: mongo:8.0@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4
+        ports: [27017:27017]
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      MONGODB_URI_TEST: mongodb://127.0.0.1:27017/nestmates-test
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version-file: .nvmrc
       - name: Validate source and Compose model
         run: |
           set -euo pipefail
           (cd frontend && npm ci && npm run lint && npm run build)
-          (cd server && npm ci && npm run lint)
+          (cd server && npm ci && npm run lint && npm test)
           bash devops/scripts/bootstrap.sh
           NEST_API_IMAGE=ghcr.io/geek-mj/nestmates-devops-api:validation NEST_PROXY_IMAGE=ghcr.io/geek-mj/nestmates-devops-proxy:validation docker compose -f devops/compose.yaml config --quiet
   build-publish:
