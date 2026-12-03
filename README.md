@@ -49,4 +49,4 @@ ESILV · Group ESILV-4-A4-PAR-ST-CDOF2 · Professor RIAHI Kenza
 
 ## Docker DevOps use case
 
-The separate devops-usecase branch applies the Docker Delivery coursework to an isolated local NestMates stack. See [DevOps guide](devops/README.md) for all six TDs, operational scripts, release evidence and security limitations.
+The devops/ folder applies the Docker Delivery coursework to an isolated local NestMates stack. See [DevOps guide](devops/README.md) for all six TDs, operational scripts, release evidence and security limitations.

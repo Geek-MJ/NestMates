@@ -1,4 +1,3 @@
-import { readFileSync } from 'node:fs';
 const DURATION_PATTERN = /^\d+\s*(ms|s|m|h|d|w|y)?$/i;
 const LOG_LEVELS = ['info', 'warn', 'error', 'silent'];
 
@@ -51,17 +50,10 @@ export function loadConfig(env = process.env) {
   const nodeEnv = readString(env, 'NODE_ENV') || 'development';
   const isProduction = nodeEnv === 'production';
 
-  function secret(name) {
-    const file = readString(env, name + '_FILE');
-    return file ? readFileSync(file, 'utf8').trim() : readString(env, name);
-  }
-  const databasePassword = secret('MONGO_APP_PASSWORD');
-  const mongodbUri = databasePassword
-    ? 'mongodb://nestmates:' + encodeURIComponent(databasePassword) + '@mongo:27017/nestmates?authSource=nestmates'
-    : readString(env, 'MONGODB_URI');
+  const mongodbUri = readString(env, 'MONGODB_URI');
   if (!mongodbUri) problems.push('MONGODB_URI is required');
 
-  const jwtSecret = secret('JWT_SECRET');
+  const jwtSecret = readString(env, 'JWT_SECRET');
   if (!jwtSecret) problems.push('JWT_SECRET is required');
   else if (jwtSecret.length < 32) problems.push('JWT_SECRET must contain at least 32 characters');
 

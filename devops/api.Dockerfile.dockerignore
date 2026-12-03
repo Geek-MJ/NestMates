@@ -13,6 +13,8 @@
 !frontend/public/**
 !devops/
 !devops/nginx.conf
+!devops/build/
+!devops/build/adapt-runtime.mjs
 .git
 .env*
 **/.env*

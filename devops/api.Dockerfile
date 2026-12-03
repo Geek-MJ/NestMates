@@ -13,6 +13,8 @@ RUN rm -rf /usr/local/lib/node_modules /usr/local/bin/npm /usr/local/bin/npx /us
 COPY --from=dependencies --chown=1000:1000 /app/node_modules ./node_modules
 COPY --chown=1000:1000 server/package.json ./
 COPY --chown=1000:1000 server/src ./src
+COPY devops/build/adapt-runtime.mjs /tmp/adapt-runtime.mjs
+RUN node /tmp/adapt-runtime.mjs && rm /tmp/adapt-runtime.mjs
 USER 1000:1000
 EXPOSE 3000
 STOPSIGNAL SIGTERM

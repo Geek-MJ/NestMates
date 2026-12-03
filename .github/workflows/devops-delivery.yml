@@ -1,7 +1,7 @@
 name: NestMates immutable delivery
 on:
   push:
-    branches: [devops-usecase]
+    branches: [main]
     paths:
       - .github/workflows/devops-delivery.yml
       - devops/*.Dockerfile
@@ -11,7 +11,8 @@ on:
       - devops/scripts/**
       - server/**
       - frontend/**
-      - .dockerignore
+      - devops/*.Dockerfile.dockerignore
+      - devops/build/**
   workflow_dispatch:
 permissions:
   contents: read

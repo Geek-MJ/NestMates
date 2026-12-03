@@ -1,4 +1,3 @@
-import { getDatabaseState } from './config/database.js';
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
@@ -46,15 +45,6 @@ export function createApp({ config, mailer, translation = createTranslationServi
   api.use('/auth', createAuthRouter({ config, mailer }));
   api.use('/users', createUsersRouter({ config }));
   api.use('/households', createHouseholdsRouter({ config, translation }));
-  app.get('/healthz', (_req, res) => res.json({ status: 'ok' }));
-  app.get('/readyz', (_req, res) => {
-    const connected = getDatabaseState() === 'connected';
-    res.status(connected ? 200 : 503).json({ status: connected ? 'ready' : 'not_ready' });
-  });
-  app.get('/version', (_req, res) => res.json({
-    application: 'nestmates', git_sha: process.env.RELEASE_GIT_SHA ?? 'local',
-    version: process.env.RELEASE_VERSION ?? 'development',
-  }));
   app.use('/api', api);
 
   app.use(notFoundHandler);

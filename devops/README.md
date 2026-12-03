@@ -24,3 +24,5 @@ See [runbook](RUNBOOK.md), [security](SECURITY.md), [Kubernetes handoff](KUBERNE
 ## Release
 
 The final published candidate is the checksum-bound pair in [evidence/TD06/final/release.env](evidence/TD06/final/release.env). Hosted integration tests: 100 passed, zero failed. Historical candidates are retained only to reproduce the actual recovery exercises. AI assistance was used for implementation, execution, debugging and documentation; the student must review and explain the result.
+
+The original frontend and backend source files are unchanged on main. Docker-specific health endpoints and mounted-file configuration are applied only inside the API image by devops/build/adapt-runtime.mjs. The existing Vercel/Render application configuration and CI workflow are retained. Historical images and evidence refer to their actual source commits.

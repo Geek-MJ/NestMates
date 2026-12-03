@@ -1,6 +1,6 @@
 # Local operations
 
-Run from the NestMates repository root on the dedicated devops-usecase branch. Docker Desktop, Bash, Python 3, curl, openssl and access to the release packages are needed.
+Run from the NestMates repository root on main. Docker Desktop, Bash, Python 3, curl, openssl and access to the release packages are needed.
 
 1. Run `bash devops/scripts/bootstrap.sh`. This creates protected local files only when missing.
 2. Use the final checksum-verified release in `devops/evidence/TD06/final/`. Both GHCR packages are public. Authenticate to GHCR using an authorized account if the packages are private. Copy its release.env to devops/release.env. Do not copy production credentials.
