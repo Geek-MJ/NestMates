@@ -1,0 +1,153 @@
+# Baseline scan review
+
+Scope: isolated loopback-only rehearsal with synthetic data; not a production approval.
+
+## api
+
+Severity counts: CRITICAL: 2, HIGH: 65, LOW: 92, MEDIUM: 134, UNKNOWN: 9
+
+High and critical findings remain unresolved. Patch the affected runtime or dependencies and rebuild/rescan; where a fix is unavailable, monitor the upstream advisory.
+- HIGH | CVE-2026-53613 | bsdutils 1:2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | bsdutils 1:2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-41992 | gzip 1.12-1 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-54369 | libacl1 2.3.1-3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | libblkid1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | libblkid1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | libmount1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | libmount1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-6020 | libpam-modules 1.5.2-6+deb12u2 | fixed: 1.5.2-6+deb12u3 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-6020 | libpam-modules-bin 1.5.2-6+deb12u2 | fixed: 1.5.2-6+deb12u3 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-6020 | libpam-runtime 1.5.2-6+deb12u2 | fixed: 1.5.2-6+deb12u3 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-6020 | libpam0g 1.5.2-6+deb12u2 | fixed: 1.5.2-6+deb12u3 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | libsmartcols1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | libsmartcols1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-16742 | libsystemd0 252.39-1~deb12u2 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-69720 | libtinfo6 6.4-4 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-16742 | libudev1 252.39-1~deb12u2 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | libuuid1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | libuuid1 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-124851 | libzstd1 1.5.4+dfsg2-5 | fixed: 1.5.4+dfsg2-5+deb12u1 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | mount 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | mount 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-69720 | ncurses-base 6.4-4 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2025-69720 | ncurses-bin 6.4-4 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-9538 | perl-base 5.36.0-7+deb12u4 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | util-linux 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | util-linux 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53613 | util-linux-extra 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-53615 | util-linux-extra 2.38.1-5+deb12u3 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- CRITICAL | CVE-2023-45853 | zlib1g 1:1.2.13.dfsg-1 | fixed: not supplied | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-85091 | zlib1g 1:1.2.13.dfsg-1 | fixed: 1:1.2.13.dfsg-1+deb12u1 | target: /input/api.tar (debian 12.15)
+- HIGH | CVE-2026-111181 | body-parser 2.3.0 | fixed: 2.4.0, 1.20.9 | target: Node.js
+- HIGH | CVE-2026-102276 | brace-expansion 2.0.2 | fixed: 5.0.10, 3.0.7, 2.1.5, 1.1.19 | target: Node.js
+- HIGH | CVE-2026-102278 | brace-expansion 2.0.2 | fixed: 5.0.11, 3.0.8, 2.1.6, 1.1.20 | target: Node.js
+- HIGH | CVE-2026-13149 | brace-expansion 2.0.2 | fixed: 5.0.7, 1.1.16, 2.1.2 | target: Node.js
+- HIGH | CVE-2026-14257 | brace-expansion 2.0.2 | fixed: 5.0.8, 3.0.3, 2.1.3, 1.1.17 | target: Node.js
+- HIGH | CVE-2026-69152 | brace-expansion 2.0.2 | fixed: 1.1.18, 2.1.4, 3.0.6, 5.0.9 | target: Node.js
+- CRITICAL | CVE-2026-137199 | cross-spawn 7.0.6 | fixed: 7.1.0, 6.0.7 | target: Node.js
+- HIGH | CVE-2026-137200 | engine.io 6.6.11 | fixed: 6.6.12 | target: Node.js
+- HIGH | CVE-2026-69192 | ip-address 10.1.0 | fixed: 10.3.1 | target: Node.js
+- HIGH | CVE-2026-125117 | mongoose 9.10.4 | fixed: 6.13.12, 7.8.13, 8.24.7, 9.11.4 | target: Node.js
+- HIGH | CVE-2026-125119 | mongoose 9.10.4 | fixed: 6.13.12, 7.8.13, 8.24.7, 9.11.4 | target: Node.js
+- HIGH | CVE-2026-113872 | multer 2.4.0 | fixed: 2.5.0 | target: Node.js
+- HIGH | CVE-2026-9496 | pacote 19.0.2 | fixed: 21.5.1 | target: Node.js
+- HIGH | CVE-2026-9496 | pacote 20.0.1 | fixed: 21.5.1 | target: Node.js
+- HIGH | CVE-2026-33671 | picomatch 4.0.3 | fixed: 4.0.4, 3.0.2, 2.3.2 | target: Node.js
+- HIGH | CVE-2026-48815 | sigstore 3.1.0 | fixed: 4.1.1 | target: Node.js
+- HIGH | CVE-2026-140230 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140231 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140234 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140235 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140236 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140238 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140239 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140240 | tar 7.5.22 | fixed: 8.0.2 | target: Node.js
+- HIGH | CVE-2026-140241 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140242 | tar 7.5.22 | fixed: 7.5.24 | target: Node.js
+- HIGH | CVE-2026-140244 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140245 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140246 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140247 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140248 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140249 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140250 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140251 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140252 | tar 7.5.22 | fixed: 8.0.0 | target: Node.js
+- HIGH | CVE-2026-140009 | ws 8.21.3 | fixed: 5.2.8, 6.2.7, 7.5.14, 8.23.0 | target: Node.js
+
+## proxy
+
+Severity counts: CRITICAL: 1, HIGH: 70, LOW: 109, MEDIUM: 99, UNKNOWN: 2
+
+High and critical findings remain unresolved. Patch the affected runtime or dependencies and rebuild/rescan; where a fix is unavailable, monitor the upstream advisory.
+- CRITICAL | CVE-2026-111497 | brotli-libs 1.2.0-r0 | fixed: 1.2.1-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-140044 | busybox 1.37.0-r30 | fixed: 1.37.0-r31 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-140044 | busybox-binsh 1.37.0-r30 | fixed: 1.37.0-r31 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-33630 | c-ares 1.34.6-r0 | fixed: 1.34.8-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-11352 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-11586 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-12064 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-5773 | curl 8.17.0-r1 | fixed: 8.20.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-6276 | curl 8.17.0-r1 | fixed: 8.20.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8286 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8458 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8925 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8927 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-92392 | curl 8.17.0-r1 | fixed: 8.23.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-9547 | curl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-107494 | libcrypto3 3.5.6-r0 | fixed: 3.5.10-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-124709 | libcrypto3 3.5.6-r0 | fixed: 3.5.10-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-14456 | libcrypto3 3.5.6-r0 | fixed: 3.5.8-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-45447 | libcrypto3 3.5.6-r0 | fixed: 3.5.7-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-11352 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-11586 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-12064 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-5773 | libcurl 8.17.0-r1 | fixed: 8.20.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-6276 | libcurl 8.17.0-r1 | fixed: 8.20.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8286 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8458 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8925 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-8927 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-92392 | libcurl 8.17.0-r1 | fixed: 8.23.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-9547 | libcurl 8.17.0-r1 | fixed: 8.22.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-113351 | libexpat 2.7.5-r0 | fixed: 2.10.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-115506 | libexpat 2.7.5-r0 | fixed: 2.10.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-117610 | libexpat 2.7.5-r0 | fixed: 2.10.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-118370 | libexpat 2.7.5-r0 | fixed: 2.10.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-45186 | libexpat 2.7.5-r0 | fixed: 2.8.1-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-66046 | libexpat 2.7.5-r0 | fixed: 2.8.4-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-76641 | libexpat 2.7.5-r0 | fixed: 2.8.4-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-76956 | libexpat 2.7.5-r0 | fixed: 2.8.4-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-76957 | libexpat 2.7.5-r0 | fixed: 2.8.4-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-77214 | libexpat 2.7.5-r0 | fixed: 2.9.0-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-93990 | libexpat 2.7.5-r0 | fixed: 2.8.5-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-107494 | libssl3 3.5.6-r0 | fixed: 3.5.10-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-124709 | libssl3 3.5.6-r0 | fixed: 3.5.10-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-14456 | libssl3 3.5.6-r0 | fixed: 3.5.8-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-45447 | libssl3 3.5.6-r0 | fixed: 3.5.7-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-53612 | libuuid 2.41.4-r0 | fixed: 2.41.6-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-53613 | libuuid 2.41.4-r0 | fixed: 2.41.6-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-53614 | libuuid 2.41.4-r0 | fixed: 2.41.6-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-76642 | libuuid 2.41.4-r0 | fixed: 2.41.6-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-78408 | libuuid 2.41.4-r0 | fixed: 2.41.6-r1 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-78410 | libuuid 2.41.4-r0 | fixed: 2.41.6-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-11979 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-6732 | libxml2 2.13.9-r0 | fixed: 2.13.9-r1 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86138 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86139 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86140 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86142 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86143 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86144 | libxml2 2.13.9-r0 | fixed: 2.13.9-r2 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-125350 | libxslt 1.1.43-r3 | fixed: 1.1.43-r4 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-87636 | libxslt 1.1.43-r3 | fixed: 1.1.43-r4 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-9947 | libxslt 1.1.43-r3 | fixed: 1.1.43-r4 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-107891 | musl 1.2.5-r23 | fixed: 1.2.5-r24 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-107891 | musl-utils 1.2.5-r23 | fixed: 1.2.5-r24 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-103111 | pcre2 10.47-r0 | fixed: 10.49-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-86145 | pcre2 10.47-r0 | fixed: 10.48-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-89157 | pcre2 10.47-r0 | fixed: 10.48-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-89161 | pcre2 10.47-r0 | fixed: 10.48-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-140044 | ssl_client 1.37.0-r30 | fixed: 1.37.0-r31 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-4775 | tiff 4.7.1-r0 | fixed: 4.7.2-r0 | target: /input/proxy.tar (alpine 3.23.4)
+- HIGH | CVE-2026-85091 | zlib 1.3.2-r0 | fixed: 1.3.2-r1 | target: /input/proxy.tar (alpine 3.23.4)

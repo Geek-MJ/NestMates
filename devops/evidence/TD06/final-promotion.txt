@@ -1,0 +1,40 @@
+api-cyclonedx.json: OK
+api-json.json: OK
+proxy-cyclonedx.json: OK
+proxy-json.json: OK
+release.env: OK
+ Image ghcr.io/geek-mj/nestmates-devops-proxy@sha256:08e36af2a8d3f8fc159e880a6c2eaeb52a2ef22a13bc475e450e1b8c4bfdf421 Pulling 
+ Image ghcr.io/geek-mj/nestmates-devops-api@sha256:259f7caa70a96b474b137537d7613cf167c1a3ca6851c433bd06403514b53b8c Pulling 
+ Image ghcr.io/geek-mj/nestmates-devops-api@sha256:259f7caa70a96b474b137537d7613cf167c1a3ca6851c433bd06403514b53b8c Pulled 
+ Image ghcr.io/geek-mj/nestmates-devops-proxy@sha256:08e36af2a8d3f8fc159e880a6c2eaeb52a2ef22a13bc475e450e1b8c4bfdf421 Pulled 
+ Container nestmates-devops-api-1 Recreate 
+ Container nestmates-devops-api-1 Recreated 
+ Container nestmates-devops-proxy-1 Recreate 
+ Container nestmates-devops-proxy-1 Recreated 
+ Container nestmates-devops-api-1 Starting 
+ Container nestmates-devops-api-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Starting 
+ Container nestmates-devops-proxy-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-proxy-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Healthy 
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release 0e15ef1710dd1cc99d199b05872fc58a8559714b
+PASS Socket.IO polling handshake
+ Container nestmates-devops-api-1 Recreate 
+ Container nestmates-devops-api-1 Recreated 
+ Container nestmates-devops-api-1 Starting 
+ Container nestmates-devops-api-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+PASS: synthetic registered account survives API-only recreation and login; MongoDB and proxy IDs unchanged.
+PASS: local immutable release 0e15ef1710dd1cc99d199b05872fc58a8559714b; MongoDB container retained

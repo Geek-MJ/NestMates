@@ -1,0 +1,34 @@
+PASS: expected service topology
+PASS: internal data network
+PASS: MongoDB on data network only
+PASS: API bridges edge and data
+PASS: proxy on edge network only
+PASS: api healthy
+PASS: api privilege policy
+PASS: api bounded resources
+PASS: api PID1 non-root, zero effective capabilities and no privilege escalation
+PASS: api no Docker socket
+PASS: api no host port
+PASS: api hardened read-only root
+PASS: api root write denied
+PASS: api writable temporary filesystem
+PASS: API secrets not in container environment
+PASS: read-only secret mount /run/secrets/jwt_secret
+PASS: read-only secret mount /run/secrets/mongo_app_password
+PASS: non-root API reads protected file secrets
+PASS: mongo healthy
+PASS: mongo privilege policy
+PASS: mongo bounded resources
+PASS: mongo PID1 non-root, zero effective capabilities and no privilege escalation
+PASS: mongo no Docker socket
+PASS: mongo no host port
+PASS: proxy healthy
+PASS: proxy privilege policy
+PASS: proxy bounded resources
+PASS: proxy PID1 non-root, zero effective capabilities and no privilege escalation
+PASS: proxy no Docker socket
+PASS: proxy loopback port only
+PASS: proxy hardened read-only root
+PASS: proxy root write denied
+PASS: proxy writable temporary filesystem
+PASS: runtime security contract

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AssertionError: mutable or unexpected image
+PASS: mutable tag rejected
+Explicit local rehearsal confirmation required
+PASS: missing local confirmation rejected
+PASS: rejected inputs did not change running containers

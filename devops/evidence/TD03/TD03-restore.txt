@@ -1,0 +1,110 @@
+backups/td03.archive.gz: OK
+Network=none Ports={}
+2026-12-03T23:16:50.363+0000	preparing collections to restore from
+2026-12-03T23:16:50.368+0000	reading metadata for `nestmates.messages` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.events` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.expenses` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.documents` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.settlements` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.households` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.users` from `archive on stdin`
+2026-12-03T23:16:50.371+0000	reading metadata for `nestmates.tasks` from `archive on stdin`
+2026-12-03T23:16:50.408+0000	restoring `nestmates.messages` from `archive on stdin`
+2026-12-03T23:16:50.410+0000	restoring `nestmates.households` from `archive on stdin`
+2026-12-03T23:16:50.423+0000	finished restoring `nestmates.households` (0 documents, 0 failures)
+2026-12-03T23:16:50.423+0000	finished restoring `nestmates.messages` (0 documents, 0 failures)
+2026-12-03T23:16:50.431+0000	restoring `nestmates.tasks` from `archive on stdin`
+2026-12-03T23:16:50.432+0000	restoring `nestmates.users` from `archive on stdin`
+2026-12-03T23:16:50.444+0000	finished restoring `nestmates.users` (1 document, 0 failures)
+2026-12-03T23:16:50.444+0000	finished restoring `nestmates.tasks` (0 documents, 0 failures)
+2026-12-03T23:16:50.450+0000	restoring `nestmates.settlements` from `archive on stdin`
+2026-12-03T23:16:50.462+0000	finished restoring `nestmates.settlements` (0 documents, 0 failures)
+2026-12-03T23:16:50.470+0000	restoring `nestmates.events` from `archive on stdin`
+2026-12-03T23:16:50.481+0000	finished restoring `nestmates.events` (0 documents, 0 failures)
+2026-12-03T23:16:50.489+0000	restoring `nestmates.expenses` from `archive on stdin`
+2026-12-03T23:16:50.491+0000	restoring `nestmates.documents` from `archive on stdin`
+2026-12-03T23:16:50.499+0000	finished restoring `nestmates.expenses` (0 documents, 0 failures)
+2026-12-03T23:16:50.502+0000	finished restoring `nestmates.documents` (0 documents, 0 failures)
+2026-12-03T23:16:50.505+0000	restoring indexes for collection `nestmates.tasks` from metadata
+2026-12-03T23:16:50.506+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_dueDate_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"dueDate", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.506+0000	restoring indexes for collection `nestmates.events` from metadata
+2026-12-03T23:16:50.506+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_date_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"date", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.506+0000	restoring indexes for collection `nestmates.messages` from metadata
+2026-12-03T23:16:50.506+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.506+0000	restoring indexes for collection `nestmates.expenses` from metadata
+2026-12-03T23:16:50.506+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.522+0000	restoring indexes for collection `nestmates.documents` from metadata
+2026-12-03T23:16:50.522+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_uploadedAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"uploadedAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.522+0000	restoring indexes for collection `nestmates.settlements` from metadata
+2026-12-03T23:16:50.522+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.525+0000	restoring indexes for collection `nestmates.households` from metadata
+2026-12-03T23:16:50.525+0000	index: &idx.IndexDocument{Options:bson.M{"name":"invitationCode_1", "unique":true, "v":2}, Key:bson.D{bson.E{Key:"invitationCode", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.527+0000	restoring indexes for collection `nestmates.users` from metadata
+2026-12-03T23:16:50.527+0000	index: &idx.IndexDocument{Options:bson.M{"name":"email_1", "unique":true, "v":2}, Key:bson.D{bson.E{Key:"email", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.527+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:50.527+0000	index: &idx.IndexDocument{Options:bson.M{"name":"resetTokenHash_1", "v":2}, Key:bson.D{bson.E{Key:"resetTokenHash", Value:1}}, PartialFilterExpression:(*bson.D)(0x256319414ca8)}
+2026-12-03T23:16:50.570+0000	1 document(s) restored successfully. 0 document(s) failed to restore.
+PASS: removed synthetic account in isolated recovery database
+2026-12-03T23:16:52.317+0000	preparing collections to restore from
+2026-12-03T23:16:52.323+0000	reading metadata for `nestmates.documents` from `archive on stdin`
+2026-12-03T23:16:52.325+0000	reading metadata for `nestmates.settlements` from `archive on stdin`
+2026-12-03T23:16:52.325+0000	reading metadata for `nestmates.households` from `archive on stdin`
+2026-12-03T23:16:52.326+0000	reading metadata for `nestmates.users` from `archive on stdin`
+2026-12-03T23:16:52.326+0000	reading metadata for `nestmates.tasks` from `archive on stdin`
+2026-12-03T23:16:52.326+0000	reading metadata for `nestmates.messages` from `archive on stdin`
+2026-12-03T23:16:52.326+0000	reading metadata for `nestmates.events` from `archive on stdin`
+2026-12-03T23:16:52.326+0000	reading metadata for `nestmates.expenses` from `archive on stdin`
+2026-12-03T23:16:52.334+0000	dropping collection `nestmates.messages` before restoring
+2026-12-03T23:16:52.334+0000	dropping collection `nestmates.households` before restoring
+2026-12-03T23:16:52.357+0000	restoring `nestmates.households` from `archive on stdin`
+2026-12-03T23:16:52.358+0000	restoring `nestmates.messages` from `archive on stdin`
+2026-12-03T23:16:52.371+0000	finished restoring `nestmates.households` (0 documents, 0 failures)
+2026-12-03T23:16:52.372+0000	finished restoring `nestmates.messages` (0 documents, 0 failures)
+2026-12-03T23:16:52.372+0000	dropping collection `nestmates.tasks` before restoring
+2026-12-03T23:16:52.372+0000	dropping collection `nestmates.users` before restoring
+2026-12-03T23:16:52.396+0000	restoring `nestmates.tasks` from `archive on stdin`
+2026-12-03T23:16:52.398+0000	restoring `nestmates.users` from `archive on stdin`
+2026-12-03T23:16:52.409+0000	finished restoring `nestmates.users` (1 document, 0 failures)
+2026-12-03T23:16:52.410+0000	finished restoring `nestmates.tasks` (0 documents, 0 failures)
+2026-12-03T23:16:52.410+0000	dropping collection `nestmates.settlements` before restoring
+2026-12-03T23:16:52.415+0000	restoring `nestmates.settlements` from `archive on stdin`
+2026-12-03T23:16:52.427+0000	finished restoring `nestmates.settlements` (0 documents, 0 failures)
+2026-12-03T23:16:52.427+0000	dropping collection `nestmates.events` before restoring
+2026-12-03T23:16:52.432+0000	restoring `nestmates.events` from `archive on stdin`
+2026-12-03T23:16:52.444+0000	finished restoring `nestmates.events` (0 documents, 0 failures)
+2026-12-03T23:16:52.444+0000	dropping collection `nestmates.documents` before restoring
+2026-12-03T23:16:52.444+0000	dropping collection `nestmates.expenses` before restoring
+2026-12-03T23:16:52.451+0000	restoring `nestmates.documents` from `archive on stdin`
+2026-12-03T23:16:52.452+0000	restoring `nestmates.expenses` from `archive on stdin`
+2026-12-03T23:16:52.463+0000	finished restoring `nestmates.expenses` (0 documents, 0 failures)
+2026-12-03T23:16:52.463+0000	finished restoring `nestmates.documents` (0 documents, 0 failures)
+2026-12-03T23:16:52.466+0000	restoring indexes for collection `nestmates.documents` from metadata
+2026-12-03T23:16:52.467+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_uploadedAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"uploadedAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.467+0000	restoring indexes for collection `nestmates.households` from metadata
+2026-12-03T23:16:52.467+0000	index: &idx.IndexDocument{Options:bson.M{"name":"invitationCode_1", "unique":true, "v":2}, Key:bson.D{bson.E{Key:"invitationCode", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.467+0000	restoring indexes for collection `nestmates.users` from metadata
+2026-12-03T23:16:52.467+0000	restoring indexes for collection `nestmates.settlements` from metadata
+2026-12-03T23:16:52.467+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.468+0000	index: &idx.IndexDocument{Options:bson.M{"name":"email_1", "unique":true, "v":2}, Key:bson.D{bson.E{Key:"email", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.468+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.468+0000	index: &idx.IndexDocument{Options:bson.M{"name":"resetTokenHash_1", "v":2}, Key:bson.D{bson.E{Key:"resetTokenHash", Value:1}}, PartialFilterExpression:(*bson.D)(0x375e348a4768)}
+2026-12-03T23:16:52.471+0000	restoring indexes for collection `nestmates.tasks` from metadata
+2026-12-03T23:16:52.471+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_dueDate_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"dueDate", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.473+0000	restoring indexes for collection `nestmates.messages` from metadata
+2026-12-03T23:16:52.473+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.476+0000	restoring indexes for collection `nestmates.events` from metadata
+2026-12-03T23:16:52.476+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_date_1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"date", Value:1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.478+0000	restoring indexes for collection `nestmates.expenses` from metadata
+2026-12-03T23:16:52.478+0000	index: &idx.IndexDocument{Options:bson.M{"name":"householdId_1_createdAt_-1", "v":2}, Key:bson.D{bson.E{Key:"householdId", Value:1}, bson.E{Key:"createdAt", Value:-1}}, PartialFilterExpression:(*bson.D)(nil)}
+2026-12-03T23:16:52.498+0000	1 document(s) restored successfully. 0 document(s) failed to restore.
+PASS: synthetic account restored
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release db0dcc42a009c8c181f4c6dd7aa52f328da10746
+PASS Socket.IO polling handshake
+PASS: verified recovery in an isolated database, live MongoDB unchanged

@@ -1,0 +1,17 @@
+captured_at_utc: 2026-12-03T23:31:10Z
+NAME                       IMAGE                                                                                                            COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+nestmates-devops-api-1     ghcr.io/geek-mj/nestmates-devops-api@sha256:2c47f3d569bf3fb844d05cd81eb775d089f0cc06a9f024ad484ceead6aa7e10f     "docker-entrypoint.s…"   api       About a minute ago   Up About a minute (healthy)   3000/tcp
+nestmates-devops-mongo-1   mongo:8.0@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4                                "docker-entrypoint.s…"   mongo     16 minutes ago       Up 13 minutes (healthy)       27017/tcp
+nestmates-devops-proxy-1   ghcr.io/geek-mj/nestmates-devops-proxy@sha256:dfc39111f20952739cbe289462a9c13b2240b26da828a208e35d5463ac76b319   "/docker-entrypoint.…"   proxy     About a minute ago   Up About a minute (healthy)   127.0.0.1:8081->8080/tcp
+Service=api Image=ghcr.io/geek-mj/nestmates-devops-api@sha256:2c47f3d569bf3fb844d05cd81eb775d089f0cc06a9f024ad484ceead6aa7e10f Health=healthy
+Service=proxy Image=ghcr.io/geek-mj/nestmates-devops-proxy@sha256:dfc39111f20952739cbe289462a9c13b2240b26da828a208e35d5463ac76b319 Health=healthy
+Service=mongo Image=mongo:8.0@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4 Health=healthy
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release 876275b1e1d51f0e88c2e0abc7a03ed805d94f29
+PASS Socket.IO polling handshake

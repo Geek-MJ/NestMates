@@ -1,0 +1,82 @@
+name: nestmates-devops
+services:
+  mongo:
+    image: mongo:8.0@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4
+    platform: linux/amd64
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD_FILE: /run/secrets/mongo_root_password
+    secrets: [mongo_root_password, mongo_app_password]
+    volumes:
+      - data:/data/db
+      - config:/data/configdb
+      - ./mongo/01-app.js:/docker-entrypoint-initdb.d/01-app.js:ro
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "if (!db.adminCommand({ping:1}).ok) quit(1)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    cpus: 1.0
+    pids_limit: 256
+    stop_grace_period: 30s
+  api:
+    image: ${NEST_API_IMAGE:?Load release.env}
+    platform: linux/amd64
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777"]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      FRONTEND_ORIGIN: http://127.0.0.1:8081
+      TRUST_PROXY: "1"
+      JWT_SECRET_FILE: /run/secrets/jwt_secret
+      MONGO_APP_PASSWORD_FILE: /run/secrets/mongo_app_password
+    secrets: [jwt_secret, mongo_app_password]
+    networks: [edge, data]
+    depends_on:
+      mongo: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/readyz').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    mem_limit: 384m
+    cpus: 1.0
+    pids_limit: 128
+    stop_grace_period: 15s
+  proxy:
+    image: ${NEST_PROXY_IMAGE:?Load release.env}
+    platform: linux/amd64
+    user: "101:101"
+    read_only: true
+    cap_drop: [ALL]
+    tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=32m,mode=1777"]
+    security_opt: ["no-new-privileges:true"]
+    ports: ["127.0.0.1:8081:8080"]
+    networks: [edge]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","wget","-q","-O","/dev/null","http://127.0.0.1:8080/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    mem_limit: 128m
+    cpus: 0.5
+    pids_limit: 64
+networks:
+  edge: {}
+  data: {internal: true}
+volumes:
+  data: {}
+  config: {}
+secrets:
+  jwt_secret: {file: ./secrets/jwt_secret}
+  mongo_root_password: {file: ./secrets/mongo_root_password}
+  mongo_app_password: {file: ./secrets/mongo_app_password}

@@ -1,0 +1,18 @@
+2026-12-03T23:16:44.146+0000	writing `nestmates.users` to `archive on stdout`
+2026-12-03T23:16:44.148+0000	writing `nestmates.tasks` to `archive on stdout`
+2026-12-03T23:16:44.157+0000	writing `nestmates.messages` to `archive on stdout`
+2026-12-03T23:16:44.158+0000	writing `nestmates.households` to `archive on stdout`
+2026-12-03T23:16:44.256+0000	done dumping `nestmates.households` (0 documents)
+2026-12-03T23:16:44.256+0000	writing `nestmates.events` to `archive on stdout`
+2026-12-03T23:16:44.256+0000	done dumping `nestmates.tasks` (0 documents)
+2026-12-03T23:16:44.256+0000	writing `nestmates.expenses` to `archive on stdout`
+2026-12-03T23:16:44.256+0000	done dumping `nestmates.messages` (0 documents)
+2026-12-03T23:16:44.256+0000	writing `nestmates.documents` to `archive on stdout`
+2026-12-03T23:16:44.256+0000	done dumping `nestmates.users` (1 document)
+2026-12-03T23:16:44.256+0000	writing `nestmates.settlements` to `archive on stdout`
+2026-12-03T23:16:44.261+0000	done dumping `nestmates.settlements` (0 documents)
+2026-12-03T23:16:44.264+0000	done dumping `nestmates.events` (0 documents)
+2026-12-03T23:16:44.265+0000	done dumping `nestmates.expenses` (0 documents)
+2026-12-03T23:16:44.265+0000	done dumping `nestmates.documents` (0 documents)
+f87704c87b6697117934edee7ecb0b70ea18b10c298f8a70c9c4773b379a7734  backups/td03.archive.gz
+PASS: logical MongoDB backup

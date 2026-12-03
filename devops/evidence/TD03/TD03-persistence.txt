@@ -1,0 +1,7 @@
+ Container nestmates-devops-api-1 Recreate 
+ Container nestmates-devops-api-1 Recreated 
+ Container nestmates-devops-api-1 Starting 
+ Container nestmates-devops-api-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+PASS: synthetic registered account survives API-only recreation and login; MongoDB and proxy IDs unchanged.

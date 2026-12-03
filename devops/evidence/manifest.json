@@ -1,0 +1,498 @@
+{
+  "schema_version": "1.0-supplementary",
+  "scope": "NestMates isolated extension; not an approved alternative assessed app",
+  "environment": "Docker Desktop on macOS ARM64, linux/amd64 containers; solo local rehearsal",
+  "active_release_sha": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+  "tool_versions": {
+    "docker": "29.9.2",
+    "compose": "5.6.1",
+    "trivy": "0.73.0"
+  },
+  "claims": [
+    {
+      "claim_id": "CLAIM-NEST-01",
+      "td": "TD01",
+      "statement": "Container lifecycle and proxy route verification",
+      "definition_refs": [
+        "compose.yaml"
+      ],
+      "test_id": "TEST-NEST-01",
+      "evidence_id": "EVID-NEST-002",
+      "result": "PASS",
+      "release_context": "Initial locally built release",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-02",
+      "td": "TD01",
+      "statement": "Graceful API SIGTERM stop and restart",
+      "definition_refs": [
+        "api.Dockerfile"
+      ],
+      "test_id": "TEST-NEST-02",
+      "evidence_id": "EVID-NEST-001",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-03",
+      "td": "TD02",
+      "statement": "Published API and proxy have immutable registry identities",
+      "definition_refs": [
+        "api.Dockerfile",
+        "proxy.Dockerfile"
+      ],
+      "test_id": "TEST-NEST-03",
+      "evidence_id": "EVID-NEST-005",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-04",
+      "td": "TD03",
+      "statement": "Synthetic account survives API recreation",
+      "definition_refs": [
+        "compose.yaml",
+        "scripts/regression.py"
+      ],
+      "test_id": "TEST-NEST-04",
+      "evidence_id": "EVID-NEST-007",
+      "result": "PASS",
+      "release_context": "Initial locally built release",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-05",
+      "td": "TD03",
+      "statement": "Checksum-verified MongoDB backup restores deleted synthetic account",
+      "definition_refs": [
+        "scripts/backup.sh",
+        "scripts/restore.sh"
+      ],
+      "test_id": "TEST-NEST-05",
+      "evidence_id": "EVID-NEST-008",
+      "result": "PASS",
+      "release_context": "Initial rehearsal contained one synthetic account",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-06",
+      "td": "TD04",
+      "statement": "Database outage makes readiness fail without killing process liveness",
+      "definition_refs": [
+        "compose.yaml",
+        "scripts/incident.sh"
+      ],
+      "test_id": "TEST-NEST-06",
+      "evidence_id": "EVID-NEST-010",
+      "result": "PASS",
+      "release_context": "Initial locally built release",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-07",
+      "td": "TD04",
+      "statement": "Private database isolation, authentication and proxy WebSocket upgrade",
+      "definition_refs": [
+        "compose.yaml",
+        "nginx.conf"
+      ],
+      "test_id": "TEST-NEST-07",
+      "evidence_id": "EVID-NEST-009",
+      "result": "PASS",
+      "release_context": "First published baseline",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-08",
+      "td": "TD05",
+      "statement": "Runtime hardening active on final application containers",
+      "definition_refs": [
+        "compose.yaml",
+        "scripts/verify_runtime.py"
+      ],
+      "test_id": "TEST-NEST-08",
+      "evidence_id": "EVID-NEST-012",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-09",
+      "td": "TD05",
+      "statement": "Final published application scan has zero critical findings; high findings remain triaged",
+      "definition_refs": [
+        "api.Dockerfile",
+        "proxy.Dockerfile"
+      ],
+      "test_id": "TEST-NEST-09",
+      "evidence_id": "EVID-NEST-033",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-10",
+      "td": "TD06",
+      "statement": "Hosted integration tests and four release jobs passed",
+      "definition_refs": [
+        "../.github/workflows/devops-delivery.yml"
+      ],
+      "test_id": "TEST-NEST-10",
+      "evidence_id": "EVID-NEST-040",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-11",
+      "td": "TD06",
+      "statement": "Mutable or unconfirmed promotion is rejected without changing containers",
+      "definition_refs": [
+        "scripts/deploy.sh"
+      ],
+      "test_id": "TEST-NEST-11",
+      "evidence_id": "EVID-NEST-047",
+      "result": "PASS",
+      "release_context": "First published baseline",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-12",
+      "td": "TD06",
+      "statement": "Manual rollback restores the previous immutable image pair",
+      "definition_refs": [
+        "scripts/rollback.sh"
+      ],
+      "test_id": "TEST-NEST-12",
+      "evidence_id": "EVID-NEST-046",
+      "result": "PASS",
+      "release_context": "Refreshed candidate to first baseline",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-13",
+      "td": "TD06",
+      "statement": "Deliberate revision mismatch triggers automatic recovery",
+      "definition_refs": [
+        "scripts/deploy.sh"
+      ],
+      "test_id": "TEST-NEST-13",
+      "evidence_id": "EVID-NEST-043",
+      "result": "PASS",
+      "release_context": "Refreshed candidate to first baseline",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    },
+    {
+      "claim_id": "CLAIM-NEST-14",
+      "td": "TD06",
+      "statement": "Final patched digest pair deployed and passed regression",
+      "definition_refs": [
+        "scripts/deploy.sh"
+      ],
+      "test_id": "TEST-NEST-14",
+      "evidence_id": "EVID-NEST-048",
+      "result": "PASS",
+      "release_context": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29",
+      "limitations": "Solo local Docker Desktop; no independent approval/replay."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "EVID-NEST-001",
+      "path": "evidence/TD01/graceful-stop.txt",
+      "sha256": "57e59b360dbc8e5421557c5fa8d7b17acfb68737fa6af8b662cc11a1826f543e",
+      "captured_at_utc": "2026-12-03T23:30:09Z"
+    },
+    {
+      "id": "EVID-NEST-002",
+      "path": "evidence/TD01/lifecycle.txt",
+      "sha256": "246cbade9f8a69b14a3322c07f11bb7f34cab31a040a4fc68febba79080ab64e",
+      "captured_at_utc": "2026-12-03T23:16:35Z"
+    },
+    {
+      "id": "EVID-NEST-003",
+      "path": "evidence/TD02/api-build.txt",
+      "sha256": "939d24a6d59791d21b5424a08ca7cc1dbab04d3c5b8c24e31f1bacd71ebb65a6",
+      "captured_at_utc": "2026-12-03T23:14:21Z"
+    },
+    {
+      "id": "EVID-NEST-004",
+      "path": "evidence/TD02/proxy-build.txt",
+      "sha256": "aa5e3177d2aa9585179c248254e31848fdb08aeb8b4cf97f64ae1039932ad223",
+      "captured_at_utc": "2026-12-03T23:14:22Z"
+    },
+    {
+      "id": "EVID-NEST-005",
+      "path": "evidence/TD02/registry.txt",
+      "sha256": "b1938783c9b16b405e771b88d89ae5bd4e683bdbc682da723f3dd09b297c092a",
+      "captured_at_utc": "2026-12-03T23:30:02Z"
+    },
+    {
+      "id": "EVID-NEST-006",
+      "path": "evidence/TD03/TD03-backup.txt",
+      "sha256": "9e9e1799b953622efb4e2ca7f30ce053000f2ff7f2885dc907bdfeaa93f3adba",
+      "captured_at_utc": "2026-12-03T23:16:44Z"
+    },
+    {
+      "id": "EVID-NEST-007",
+      "path": "evidence/TD03/TD03-persistence.txt",
+      "sha256": "c44040d40e0233ecb9c00d5ffac120532054436a4a1de1ea1ea9076726a51fda",
+      "captured_at_utc": "2026-12-03T23:16:43Z"
+    },
+    {
+      "id": "EVID-NEST-008",
+      "path": "evidence/TD03/TD03-restore.txt",
+      "sha256": "7512abb1af3a0369ac7c6437a94c2bc904c111d0d159e80ab88c1e842221b9f4",
+      "captured_at_utc": "2026-12-03T23:16:54Z"
+    },
+    {
+      "id": "EVID-NEST-009",
+      "path": "evidence/TD04/connectivity.txt",
+      "sha256": "fd1b269a409d98e28146f9e7cf5fdde99133c5b1cc2f8845b34c292b8520fde7",
+      "captured_at_utc": "2026-12-03T23:22:44Z"
+    },
+    {
+      "id": "EVID-NEST-010",
+      "path": "evidence/TD04/incident.txt",
+      "sha256": "3e961365268939d3741bc88e486c217175ffeacf5997859fb57b8b4e15a4952a",
+      "captured_at_utc": "2026-12-03T23:17:44Z"
+    },
+    {
+      "id": "EVID-NEST-011",
+      "path": "evidence/TD05/final-runtime.txt",
+      "sha256": "03d0dd8c6be00cec16ae411322c06b8a23385c97197b9737650b615fadc4ceb4",
+      "captured_at_utc": "2026-12-03T23:26:37Z"
+    },
+    {
+      "id": "EVID-NEST-012",
+      "path": "evidence/TD05/patched-runtime.txt",
+      "sha256": "03d0dd8c6be00cec16ae411322c06b8a23385c97197b9737650b615fadc4ceb4",
+      "captured_at_utc": "2026-12-03T23:30:01Z"
+    },
+    {
+      "id": "EVID-NEST-013",
+      "path": "evidence/TD05/runtime.txt",
+      "sha256": "03d0dd8c6be00cec16ae411322c06b8a23385c97197b9737650b615fadc4ceb4",
+      "captured_at_utc": "2026-12-03T23:17:33Z"
+    },
+    {
+      "id": "EVID-NEST-014",
+      "path": "evidence/TD05/scan-summary.md",
+      "sha256": "5cea16a8bfafc5469441d4f690c136e33d1b2db140efb8a21e78d31cedb34805",
+      "captured_at_utc": "2026-12-03T23:30:06Z"
+    },
+    {
+      "id": "EVID-NEST-015",
+      "path": "evidence/TD06/baseline/REVIEW.md",
+      "sha256": "a1f3814ca12d3a49ee659ab6822057e4e5d1bc913f8dd1624006f84bbf78b614",
+      "captured_at_utc": "2026-12-03T23:18:55Z"
+    },
+    {
+      "id": "EVID-NEST-016",
+      "path": "evidence/TD06/baseline/SHA256SUMS",
+      "sha256": "929588a8b8dc01cd46cb605ad2e45b115169515dd11f00d7224d7bebdac61222",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-017",
+      "path": "evidence/TD06/baseline/api-cyclonedx.json",
+      "sha256": "0878969f7b00b0554099da4dbc645e2517cdec8e5b7dae8e9881ad8eb14ceb90",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-018",
+      "path": "evidence/TD06/baseline/api-json.json",
+      "sha256": "fc4cb20a1fe675740342510fc0ef33009be83b39ccd840e952fd3ce9651d69f3",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-019",
+      "path": "evidence/TD06/baseline/proxy-cyclonedx.json",
+      "sha256": "c40ff9c0397eba9f4c1144dc8afadf9184c041dd281fdaa24529cba6b0542b35",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-020",
+      "path": "evidence/TD06/baseline/proxy-json.json",
+      "sha256": "640a7c28757ff18c4d86edd1e4d7db02e5b924d692ecfe726e6baa1168c7260e",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-021",
+      "path": "evidence/TD06/baseline/release.env",
+      "sha256": "94d9c55e71cc1cda5d8aee4abcfa978cc7c7752f4fca8975fb5f71460e6ee88d",
+      "captured_at_utc": "2026-12-03T23:18:53Z"
+    },
+    {
+      "id": "EVID-NEST-022",
+      "path": "evidence/TD06/baseline/run.json",
+      "sha256": "23d9a2de7d01f0c4f4ba9ae0e4eec9414286e25e1e64d7b60e3ab0574a3402bf",
+      "captured_at_utc": "2026-12-03T23:18:55Z"
+    },
+    {
+      "id": "EVID-NEST-023",
+      "path": "evidence/TD06/bootstrap-release.txt",
+      "sha256": "3b247577dd3dbbdbffc574b6bb233e935f7d4018b10a551498c1e26f40ace6a5",
+      "captured_at_utc": "2026-12-03T23:20:45Z"
+    },
+    {
+      "id": "EVID-NEST-024",
+      "path": "evidence/TD06/candidate/REVIEW.md",
+      "sha256": "29ff69bf3ca6a0af32fd5b5852274cf28cc536500b2f82686b66a444514ec95f",
+      "captured_at_utc": "2026-12-03T23:24:42Z"
+    },
+    {
+      "id": "EVID-NEST-025",
+      "path": "evidence/TD06/candidate/SHA256SUMS",
+      "sha256": "5c97b8d3e6d45546c4b1b8c293ef97d80b6e3387b4af378c3bc72133c69a1fcc",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-026",
+      "path": "evidence/TD06/candidate/api-cyclonedx.json",
+      "sha256": "47a5cc298fa6fbe2c9c732e00ab467759735eb950ea69207dbac9c695a407092",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-027",
+      "path": "evidence/TD06/candidate/api-json.json",
+      "sha256": "d899d2978724c737bb62d962ec9d6a6b4ae9353dbdcbec2802d4ab895756631f",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-028",
+      "path": "evidence/TD06/candidate/proxy-cyclonedx.json",
+      "sha256": "e4b5f01499f7e5e13f02832469a16dbfaa1f3c46219c63621e058e051526187e",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-029",
+      "path": "evidence/TD06/candidate/proxy-json.json",
+      "sha256": "36b3d11925792c792cd955f46272b7f00033fc00aed9b2b3a7dea9934f8cbd69",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-030",
+      "path": "evidence/TD06/candidate/release.env",
+      "sha256": "c8736e5b07d018decc19d693cd1c1f869c712604779cb135911cce4e6ab92131",
+      "captured_at_utc": "2026-12-03T23:24:41Z"
+    },
+    {
+      "id": "EVID-NEST-031",
+      "path": "evidence/TD06/candidate/run.json",
+      "sha256": "a10c5729b99d0c3995383350c9ccd31317114745a3eecd18e7ca31c87f65909a",
+      "captured_at_utc": "2026-12-03T23:24:42Z"
+    },
+    {
+      "id": "EVID-NEST-032",
+      "path": "evidence/TD06/deploy-candidate.txt",
+      "sha256": "792cb66c8856a1cb5c1a287d52e01678c565ad1a4f5714f1e10106922ea84dc8",
+      "captured_at_utc": "2026-12-03T23:25:16Z"
+    },
+    {
+      "id": "EVID-NEST-033",
+      "path": "evidence/TD06/final/REVIEW.md",
+      "sha256": "d3e4f833012bbdc501a17a939d968cbf24066a666de3ef84278e1cd864deeb76",
+      "captured_at_utc": "2026-12-03T23:29:35Z"
+    },
+    {
+      "id": "EVID-NEST-034",
+      "path": "evidence/TD06/final/SHA256SUMS",
+      "sha256": "35717a3913156606fea0e22bc94a71d17f690766474283b557cc098b8e27d56e",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-035",
+      "path": "evidence/TD06/final/api-cyclonedx.json",
+      "sha256": "3b353d3ded5f9bb7f94e7a96840c7c347c66a6b4e0a11bb57acfa9d6352868e4",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-036",
+      "path": "evidence/TD06/final/api-json.json",
+      "sha256": "f8b5d55d041a1346ab5a41d1c450195795a93dfd7b19bebc4fd81bd342b9a1ab",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-037",
+      "path": "evidence/TD06/final/proxy-cyclonedx.json",
+      "sha256": "69ff92bbc17b6a1e6f294c6070cc5f86d3dd3a481411843ac72ec43546cf859e",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-038",
+      "path": "evidence/TD06/final/proxy-json.json",
+      "sha256": "6f72953d1ba61780de8eb5677fcca8597c1e786d72becc383652fd7445535364",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-039",
+      "path": "evidence/TD06/final/release.env",
+      "sha256": "e30746021f61c06c00b27ba38acd9c2368b1af4f89de05c19b9013878e47353b",
+      "captured_at_utc": "2026-12-03T23:29:33Z"
+    },
+    {
+      "id": "EVID-NEST-040",
+      "path": "evidence/TD06/final/run.json",
+      "sha256": "eb02bf26d0929825f3be3ca3a278aa38b508dcb7bb12ee38604e3c65bc89439c",
+      "captured_at_utc": "2026-12-03T23:29:35Z"
+    },
+    {
+      "id": "EVID-NEST-041",
+      "path": "evidence/TD06/final-promotion.txt",
+      "sha256": "a22dc4a2bc4147777b44f9840ae14e7570bb1615ea023f2a959939a3a58ca902",
+      "captured_at_utc": "2026-12-03T23:26:36Z"
+    },
+    {
+      "id": "EVID-NEST-042",
+      "path": "evidence/TD06/final-state.txt",
+      "sha256": "567c5876b8a0079d523b0f90d75a5ef224684088029b4256035e9c5648d32a59",
+      "captured_at_utc": "2026-12-03T23:31:10Z"
+    },
+    {
+      "id": "EVID-NEST-043",
+      "path": "evidence/TD06/injected-failure.txt",
+      "sha256": "b2bccb62ab44d9f8608291163b667fd91f5555d94dd503a60d5164c30458d53d",
+      "captured_at_utc": "2026-12-03T23:26:15Z"
+    },
+    {
+      "id": "EVID-NEST-044",
+      "path": "evidence/TD06/integration-ci.json",
+      "sha256": "e6c3a26a52b99979c92423ad08c758f76538169920c9140f97dad356e0df4276",
+      "captured_at_utc": "2026-12-03T23:22:13Z"
+    },
+    {
+      "id": "EVID-NEST-045",
+      "path": "evidence/TD06/integration-results.txt",
+      "sha256": "5bfa01bf9ed19572a1be5651b8be8a026edb369d6d65219d41c1c6dbecf09136",
+      "captured_at_utc": "2026-12-03T23:30:06Z"
+    },
+    {
+      "id": "EVID-NEST-046",
+      "path": "evidence/TD06/manual-rollback.txt",
+      "sha256": "075cc34f9e939966d1bd40c32dfb7925e6f68ed18980980e4084dda3e66e63fa",
+      "captured_at_utc": "2026-12-03T23:25:39Z"
+    },
+    {
+      "id": "EVID-NEST-047",
+      "path": "evidence/TD06/negative-admission.txt",
+      "sha256": "6b5cb08ab6f5a47de3e9cefbf574c62b65ca89c154f05d0bff8a804e6007fca6",
+      "captured_at_utc": "2026-12-03T23:22:45Z"
+    },
+    {
+      "id": "EVID-NEST-048",
+      "path": "evidence/TD06/patched-promotion.txt",
+      "sha256": "0f2fe5336d1b38a326a571d541b6d3f5fd041350f91302c8d3e92ad67748655c",
+      "captured_at_utc": "2026-12-03T23:30:01Z"
+    }
+  ],
+  "limitations": [
+    "63 high findings remain across the two scanned images; no public production approval.",
+    "MongoDB base is pinned but not included in the application scans.",
+    "No independent replay, approved Ubuntu lab, production TLS, SMTP or Google translation credentials.",
+    "Older rehearsal releases contain unresolved critical findings and must not be used for production rollback."
+  ]
+}
