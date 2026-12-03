@@ -1,0 +1,4443 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:74f2ea10-128a-4c15-8e76-cedef388e690",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T23:29:02+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.73.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "87b38245-8701-4fff-8707-1292a01f6b5c",
+      "type": "container",
+      "name": "/input/proxy.tar",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:00052d18c950c80abaec242318f8bd760ef299966f87d8c6b116f16016f68892"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:2905b9963ff30d787a9c75efa70a68f4372091a4c6794da3c08b5f82237dfc26"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:76d28e61993f7e88d78daa293c15609e9ff96037fbfd62f89adfe6529064084b"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:aa528911e292f7a68d7d40bab774d5a94f5b1b823585c2de7da5e8ef64eda5ed"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:b8edda8641ac49fd7047a93743731efdb098fe4323b0293615a4daf1a6ff6b07"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:c1f98b34d1681480c5330d95e7233b01a0eae9ce892f915bfd6b8ba45f81e56d"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:ea99b346cd2fd6e72cbcf6e367eeb09afad17bf7c005973dea3e13b74169fa4f"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:f3ab0add3da3d203af0bca76efed2ff7070cbdedef5c51bfd89b5013011c9e97"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:f3fc23f90da4deec07e69c635dcb622701554b86ca6169b4ce36067c949ace69"
+        },
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:179f750356abdbf2c032fb5c7cf9b0c1170e749a2a8cccfecc87d2f8542d5209"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:maintainer",
+          "value": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.created",
+          "value": "2026-10-19T01:52:08.083Z"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.description",
+          "value": "Unprivileged NGINX Dockerfiles"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.licenses",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.revision",
+          "value": "876275b1e1d51f0e88c2e0abc7a03ed805d94f29"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.source",
+          "value": "https://github.com/Geek-MJ/NestMates"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.title",
+          "value": "docker-nginx-unprivileged"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.url",
+          "value": "https://github.com/nginx/docker-nginx-unprivileged"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:org.opencontainers.image.version",
+          "value": "1.30.6-alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        },
+        {
+          "name": "aquasecurity:trivy:Size",
+          "value": "74959872"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "c66c24f4-72ce-41e2-9f6a-515fe1b3b861",
+      "type": "operating-system",
+      "name": "alpine",
+      "version": "3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "os-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "alpine"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/alpine-baselayout-data@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "alpine-baselayout-data",
+      "version": "3.7.2-r1",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "c6f9bded17d844b6f1b0bb5766d2c35c0d5c8508"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/alpine-baselayout-data@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "alpine-baselayout-data@3.7.2-r1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "alpine-baselayout"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.7.2-r1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/alpine-baselayout@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "alpine-baselayout",
+      "version": "3.7.2-r1",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "f0fcfdc2f4da058af6473bc45c4eab62916225b2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/alpine-baselayout@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "alpine-baselayout@3.7.2-r1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "alpine-baselayout"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.7.2-r1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "alpine-keys",
+      "version": "2.6-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "d8d6b80e53c059a77e4915da78ba964f3ffea240"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "alpine-keys@2.6-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "alpine-keys"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "2.6-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/alpine-release@3.24.2-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "alpine-release",
+      "version": "3.24.2-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "6fd1be469ca235e9c62f1b73fa3e5bffafdeb6b5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/alpine-release@3.24.2-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "alpine-release@3.24.2-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "alpine-base"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.24.2-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/apk-tools@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "apk-tools",
+      "version": "3.0.8-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "786130a8f2d3ac69fc316118757b7e8151b8b8c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/apk-tools@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "apk-tools@3.0.8-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "apk-tools"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.0.8-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/brotli-libs@1.2.1-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "prspkt <prspkt@protonmail.com>"
+      },
+      "name": "brotli-libs",
+      "version": "1.2.1-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "f482d0e3f6ec36fd4910358472c6b48be6388584"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/brotli-libs@1.2.1-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "brotli-libs@1.2.1-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "brotli"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.2.1-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
+      },
+      "name": "busybox-binsh",
+      "version": "1.37.0-r31",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "5cbd14acc6f1804c5bac6c77dc2c492f010b0fc7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "busybox-binsh@1.37.0-r31"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "busybox"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.37.0-r31"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
+      },
+      "name": "busybox",
+      "version": "1.37.0-r31",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "b5405ebc02f7dd8be95b6265c54b243d5456ab8f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "busybox@1.37.0-r31"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "busybox"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.37.0-r31"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/c-ares@1.34.8-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Carlo Landmeter <clandmeter@alpinelinux.org>"
+      },
+      "name": "c-ares",
+      "version": "1.34.8-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "640a28ff6245f701d464fba53a05b1bc657c37a7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/c-ares@1.34.8-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "c-ares@1.34.8-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "c-ares"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.34.8-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/ca-certificates-bundle@20260909-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "ca-certificates-bundle",
+      "version": "20260909-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "791237cee877988893a354b5f6c9c44f35d4edb9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/ca-certificates-bundle@20260909-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ca-certificates-bundle@20260909-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "ca-certificates"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "20260909-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/ca-certificates@20260909-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "ca-certificates",
+      "version": "20260909-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "5fca7df9ec42a2490de8b105f8d44937e83fe2e2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/ca-certificates@20260909-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ca-certificates@20260909-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "ca-certificates"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "20260909-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Achill Gilgenast <achill@achill.org>"
+      },
+      "name": "curl",
+      "version": "8.22.0-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "cfbb78b38d8f69e33129b7e98863f1759878010d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "curl"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "curl@8.22.0-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "curl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "8.22.0-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/gettext-envsubst@1.0-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Carlo Landmeter <clandmeter@alpinelinux.org>"
+      },
+      "name": "gettext-envsubst",
+      "version": "1.0-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "a262710a91302c188f0382c1f3981724ce639b39"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/gettext-envsubst@1.0-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b8edda8641ac49fd7047a93743731efdb098fe4323b0293615a4daf1a6ff6b07"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "gettext-envsubst@1.0-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "gettext"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.0-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libapk@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libapk",
+      "version": "3.0.8-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "b93ce9573c1d0db3eea7ce32841ad0857abc4a54"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libapk@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libapk@3.0.8-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "apk-tools"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.0.8-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libcrypto3",
+      "version": "3.5.10-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "d83228b73d414705c7bf3b97ff4b2611211b69dc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libcrypto3@3.5.10-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "openssl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.5.10-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Achill Gilgenast <achill@achill.org>"
+      },
+      "name": "libcurl",
+      "version": "8.22.0-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "7816006b6af2270ab6e7e85f74adb94c16bdc48b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "curl"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libcurl@8.22.0-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "curl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "8.22.0-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libidn2",
+      "version": "2.3.8-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "5800d14ce89e16148f4ccc2df74235ce7aedf800"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libidn2@2.3.8-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "libidn2"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "2.3.8-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libintl@1.0-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Carlo Landmeter <clandmeter@alpinelinux.org>"
+      },
+      "name": "libintl",
+      "version": "1.0-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "282d6642ccac87237e43a864159d73cf5abe7550"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libintl@1.0-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b8edda8641ac49fd7047a93743731efdb098fe4323b0293615a4daf1a6ff6b07"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libintl@1.0-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "gettext"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.0-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libpsl@0.21.5-r3?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libpsl",
+      "version": "0.21.5-r3",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "a551ddd5d6cb3913e1a1f47b02f21ae068b5e90a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libpsl@0.21.5-r3?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libpsl@0.21.5-r3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "libpsl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "0.21.5-r3"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libssl3",
+      "version": "3.5.10-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "20514c8dbf0dc37e70f42e6ecfb376b699e5f7bd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libssl3@3.5.10-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "openssl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "3.5.10-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "libunistring",
+      "version": "1.4.2-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "f509c801d070f8ea9f7400d5093c888ff1fee02e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libunistring@1.4.2-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "libunistring"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.4.2-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/musl-utils@1.2.6-r2?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "musl-utils",
+      "version": "1.2.6-r2",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "75ada3c48d63ec5d87c42fdf934a3fdd11298dc5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/musl-utils@1.2.6-r2?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "musl-utils@1.2.6-r2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "musl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.2.6-r2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "musl",
+      "version": "1.2.6-r3",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "770e8304d958dced98d76997df9e8fa1db5ca32f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "musl@1.2.6-r3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "musl"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.2.6-r3"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/nghttp2-libs@1.70.0-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Francesco Colista <fcolista@alpinelinux.org>"
+      },
+      "name": "nghttp2-libs",
+      "version": "1.70.0-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "63bd319b9af1c3d3c730c96b04a889964696f367"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/nghttp2-libs@1.70.0-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "nghttp2-libs@1.70.0-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "nghttp2"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.70.0-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/nginx@1.30.8-r1?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Jakub Jirutka <jakub@jirutka.cz>"
+      },
+      "name": "nginx",
+      "version": "1.30.8-r1",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "298147c82b88ed5a1d2206dbf7660551ef293bba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/nginx@1.30.8-r1?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "nginx@1.30.8-r1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "nginx"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.30.8-r1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/pcre2@10.49-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Jakub Jirutka <jakub@jirutka.cz>"
+      },
+      "name": "pcre2",
+      "version": "10.49-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "ec992b00baf71bba1dd9e2179613f9233af35c8d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/pcre2@10.49-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b8edda8641ac49fd7047a93743731efdb098fe4323b0293615a4daf1a6ff6b07"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pcre2@10.49-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "pcre2"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "10.49-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/scanelf@1.3.9-r1?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "scanelf",
+      "version": "1.3.9-r1",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "013f903d0ba219673aebbdd04f74bb5ed82b01f0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/scanelf@1.3.9-r1?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "scanelf@1.3.9-r1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "pax-utils"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.3.9-r1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
+      },
+      "name": "ssl_client",
+      "version": "1.37.0-r31",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "c220f4a5125a313af733e98def94132bb1e9d40d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ssl_client@1.37.0-r31"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "busybox"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.37.0-r31"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/tzdata@2026e-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "tzdata",
+      "version": "2026e-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "f0e583fbc59bdeb44ff11df175529ae485353465"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public-Domain"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/tzdata@2026e-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b8edda8641ac49fd7047a93743731efdb098fe4323b0293615a4daf1a6ff6b07"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tzdata@2026e-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "tzdata"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "2026e-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "zlib",
+      "version": "1.4-r0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "e23f9ce4e32cbdd27bf1c89d84e83ba61c4290bc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Zlib"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:1ecbc940f14983f11ef6c512136f55be0a99a75c0d581ef69a6c8854a2c2b036"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "zlib@1.4-r0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "zlib"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.4-r0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:apk/alpine/zstd-libs@1.5.7-r2?arch=x86_64&distro=3.24.2",
+      "type": "library",
+      "supplier": {
+        "name": "Natanael Copa <ncopa@alpinelinux.org>"
+      },
+      "name": "zstd-libs",
+      "version": "1.5.7-r2",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "9569ce3a97c4109e8e53ddde9f3e1bd272613540"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:apk/alpine/zstd-libs@1.5.7-r2?arch=x86_64&distro=3.24.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:901452d457987140a54c0dffb3328676c46b4022a79e41394a69b57ddaf6b3b8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "zstd-libs@1.5.7-r2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "alpine"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "zstd"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "1.5.7-r2"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "87b38245-8701-4fff-8707-1292a01f6b5c",
+      "dependsOn": [
+        "c66c24f4-72ce-41e2-9f6a-515fe1b3b861"
+      ]
+    },
+    {
+      "ref": "c66c24f4-72ce-41e2-9f6a-515fe1b3b861",
+      "dependsOn": [
+        "pkg:apk/alpine/alpine-baselayout@3.7.2-r1?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/alpine-release@3.24.2-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/apk-tools@3.0.8-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/ca-certificates@20260909-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/gettext-envsubst@1.0-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl-utils@1.2.6-r2?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/nginx@1.30.8-r1?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/tzdata@2026e-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/alpine-baselayout-data@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:apk/alpine/alpine-baselayout@3.7.2-r1?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/alpine-baselayout-data@3.7.2-r1?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:apk/alpine/alpine-release@3.24.2-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/apk-tools@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/ca-certificates-bundle@20260909-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libapk@3.0.8-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/brotli-libs@1.2.1-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/c-ares@1.34.8-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/ca-certificates-bundle@20260909-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:apk/alpine/ca-certificates@20260909-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/gettext-envsubst@1.0-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libintl@1.0-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libapk@3.0.8-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/brotli-libs@1.2.1-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/c-ares@1.34.8-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/ca-certificates-bundle@20260909-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libpsl@0.21.5-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/nghttp2-libs@1.70.0-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zstd-libs@1.5.7-r2?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libintl@1.0-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libpsl@0.21.5-r3?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/musl-utils@1.2.6-r2?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/scanelf@1.3.9-r1?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:apk/alpine/nghttp2-libs@1.70.0-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/nginx@1.30.8-r1?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/pcre2@10.49-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/pcre2@10.49-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/scanelf@1.3.9-r1?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.24.2",
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/tzdata@2026e-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/zstd-libs@1.5.7-r2?arch=x86_64&distro=3.24.2",
+      "dependsOn": [
+        "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=3.24.2"
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2026-107891",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        190
+      ],
+      "description": "musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly leading to incorrect allocation sizes and out-of-bounds heap writes.",
+      "recommendation": "Upgrade musl-utils to version 1.2.6-r3",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-107891"
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2026/10/21/18"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-107891"
+        },
+        {
+          "url": "https://git.musl-libc.org/cgit/musl/commit/?id=7813e9119eb5fe681b6750b8a033a0490bca0941"
+        },
+        {
+          "url": "https://musl.libc.org"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107891"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-107891"
+        },
+        {
+          "url": "https://www.openwall.com/lists/musl/2026/10/21/1"
+        }
+      ],
+      "published": "2026-11-05T16:17:32+00:00",
+      "updated": "2026-11-12T22:09:39+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/musl-utils@1.2.6-r2?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "1.2.6-r2",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-107928",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 4.8,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        126
+      ],
+      "description": "When curl is built with GnuTLS, a malicious WebSocket server can make curl\nsend memory past its send buffer. This is due to an out of bounds read\nfollowing when `gnutls_record_send()` returns a number of bytes sent **greater\nthan the number of bytes it was given to send**. GnuTLS does that after a\nblocked send.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-107928"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-107928"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-107928.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-107928.json"
+        },
+        {
+          "url": "https://hackerone.com/reports/4099194"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107928"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-107928"
+        }
+      ],
+      "published": "2026-10-20T21:17:15+00:00",
+      "updated": "2026-10-30T17:17:12+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-107929",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "low"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        488
+      ],
+      "description": "When `CURLOPT_INTERFACE` (or the command line tool's `--interface` option) is\nset with one of the documented prefixes (`if!`, `host!`, `ifhost!`), that\nbinding is not part of the connection reuse key, so a later transfer asking\nfor a different source can silently reuse an existing connection and go out\nfrom the earlier transfer's source address",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-107929"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-107929"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-107929.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-107929.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-9644-8jhv-gxgm"
+        },
+        {
+          "url": "https://hackerone.com/reports/4099618"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107929"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-107929"
+        }
+      ],
+      "published": "2026-10-20T21:17:15+00:00",
+      "updated": "2026-10-30T17:17:12+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-140044",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        552
+      ],
+      "description": "Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.",
+      "recommendation": "Upgrade busybox to version 1.37.0-r32; Upgrade busybox-binsh to version 1.37.0-r32; Upgrade ssl_client to version 1.37.0-r32",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-140044"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-140044"
+        },
+        {
+          "url": "https://fluidattacks.com/advisories/pulp"
+        },
+        {
+          "url": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd"
+        },
+        {
+          "url": "https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140044"
+        },
+        {
+          "url": "https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-140044"
+        }
+      ],
+      "published": "2026-12-01T18:17:26+00:00",
+      "updated": "2026-12-01T22:17:59+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "1.37.0-r31",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "1.37.0-r31",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "1.37.0-r31",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86409",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "low"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.3,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "Setting `CURLOPT_AWS_SIGV4` to NULL but does not disable SigV4 authentication,\ncontrary to expectations and documentation. A subsequent transfer on the same\nhandle still sends an `Authorization: AWS4-HMAC-SHA256` header to whatever URL\nisset next, leaking state information.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86409"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86409"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86409.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86409.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-57hx-469r-xq3r"
+        },
+        {
+          "url": "https://hackerone.com/reports/3973135"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86409"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86409"
+        }
+      ],
+      "published": "2026-10-20T20:17:25+00:00",
+      "updated": "2026-10-29T19:17:27+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86410",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.8,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        297
+      ],
+      "description": "A flaw in the curl command line tool's logic makes it only set SSH host\nverification options when interacting directly using SFTP or SCP, and not as a\nresult of following a redirect.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86410"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86410"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86410.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86410.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-4fmg-fm23-j6fc"
+        },
+        {
+          "url": "https://hackerone.com/reports/3973176"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86410"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86410"
+        }
+      ],
+      "published": "2026-10-20T20:17:25+00:00",
+      "updated": "2026-10-29T19:17:27+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86411",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.9,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        488
+      ],
+      "description": "An `ftp://` transfer configured with `CURLUSESSL_NONE` can reuse a pooled FTP\ncontrol connection that a previous easy handle upgraded with `STARTTLS` and\nauthenticated using a client certificate. The second handle performs neither a\nnew TLS handshake nor a new FTP login, so the server continues to authorize it\nunder the first handle's certificate identity.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86411"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86411"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86411.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86411.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-533v-mrfx-494r"
+        },
+        {
+          "url": "https://hackerone.com/reports/3973190"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86411"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86411"
+        }
+      ],
+      "published": "2026-10-20T20:17:25+00:00",
+      "updated": "2026-10-29T19:17:27+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86412",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.3,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        754
+      ],
+      "description": "A remote HTTP server can set a cookie that curl accepts and writes to a\nNetscape cookie jar but cannot reload. On the next invocation using the same\npath for `--cookie` and `--cookie-jar`, curl fails before connecting, then the\ncleanup procedure replaces the jar with an empty file, deleting cookies for\nunrelated domains.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86412"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86412"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86412.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86412.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-cfhr-3c9j-cfhw"
+        },
+        {
+          "url": "https://hackerone.com/reports/3973201"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86412"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86412"
+        }
+      ],
+      "published": "2026-10-20T20:17:25+00:00",
+      "updated": "2026-10-29T19:17:27+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86413",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.3,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "When using an *ambient user* in a first transfer doing Negotiate\nauthentication and asked to follow redirects, curl could pass on its\ncredential details to an unrelated second origin when asked to redirect there.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86413"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86413"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86413.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86413.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-x2p4-rxj5-99w6"
+        },
+        {
+          "url": "https://hackerone.com/reports/3993549"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86413"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86413"
+        }
+      ],
+      "published": "2026-10-20T20:17:25+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86414",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.5,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "An HTTP proxy can trick libcurl into sending the origin's credentials (Basic\npassword, or a Negotiate/Kerberos ticket) to the proxy itself, by answering\nthe `CONNECT` tunnel request with 401 `WWW-Authenticate:` instead of the\nexpected 407 `Proxy-Authenticate:`.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86414"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86414"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86414.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86414.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-6qvf-c7g3-j256"
+        },
+        {
+          "url": "https://hackerone.com/reports/3993566"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86414"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86414"
+        }
+      ],
+      "published": "2026-10-20T21:17:19+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86415",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "libcurl's connection cache match function never considers the automatic client\ncertificate option, so a cached, already authenticated Schannel connection can\nbe handed to a transfer that got redirected to a different origin, even though\nthe code explicitly switched off the auto client cert option for that transfer\nto prevent exactly this.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-86415"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-86415"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86415.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-86415.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-4g5c-8qrq-wcmw"
+        },
+        {
+          "url": "https://hackerone.com/reports/3993870"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86415"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-86415"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87861",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "When using ambient user credentials, an HTTP request directed to one origin\nmay be dispatched over a connection previously authenticated via Negotiate for\na different origin, leaving the request's intended credentials unused.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87861"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87861"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87861.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87861.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-34qg-cqjx-hpwx"
+        },
+        {
+          "url": "https://hackerone.com/reports/3972094"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87861"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87861"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87862",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "Importing a `includeSubDomains` parent HSTS entry before a longer-lived child\nentry, silently drops the child. Consequently, when the parent expires, the\nchild's valid HSTS policy is lost, causing curl to issue unencrypted HTTP\nrequests rather than upgrading to HTTPS.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87862"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87862"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87862.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87862.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-29c5-pmm5-3j3x"
+        },
+        {
+          "url": "https://hackerone.com/reports/3972357"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87862"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87862"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87863",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        201
+      ],
+      "description": "An authenticated HTTPS origin can supply an HSTS `max-age` value that the\nparser accepts, but time serialization later fails to process. On 64-bit\nsystems, extreme max-age values compute an absolute expiry within standard\ntime integer limits that exceeds calendar time structure bounds. During cache\nsaves, the original HSTS file is truncated before writing a temporary\nreplacement; when serialization fails, the temporary file is deleted, leaving\nan empty or partial cache. Because the save error is silently ignored during\ncleanup, curl exits successfully despite the data loss.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87863"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87863"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87863.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87863.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-53q4-87wj-266h"
+        },
+        {
+          "url": "https://hackerone.com/reports/3972373"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87863"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87863"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:45+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87864",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        130
+      ],
+      "description": "Enabling `CURLOPT_CRLF` causes curl to advertise the raw input byte count in\nthe `IMAP APPEND {N}` literal while transmitting line-ending expanded data.\nThe server reads only $N$ bytes for the payload, causing the remaining\noverflow bytes to be interpreted and executed as pipelined IMAP commands\nwithin the authenticated session.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87864"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87864"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87864.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87864.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-mxp6-wxxv-r9rj"
+        },
+        {
+          "url": "https://hackerone.com/reports/3972403"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87864"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87864"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:46+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87865",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "amazon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 7.4,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        295
+      ],
+      "description": "When libcurl uses libssh2 with a hashed `known_hosts` file, an unrelated\ninitial entry can cause host key validation to report a key *mismatch* as a\n*missing* key to the `CURLOPT_SSH_KEYFUNCTION` callback.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87865"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87865"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87865.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87865.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-4cqc-m8hm-7c9j"
+        },
+        {
+          "url": "https://hackerone.com/reports/3975408"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87865"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87865"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-30T12:16:46+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87866",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        295
+      ],
+      "description": "When built with wolfSSL, curl can successfully validate a pinned public key\nhash against a key the TLS peer does not possess. During the TLS handshake,\nwolfSSL validates the connection, but curl's subsequent re-parsing of the same\ncertificate - tricked by a manipulated validity length field - extracts and\nmatches a different embedded key, incorrectly authorizing the pinned public\nkey.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-87866"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-87866"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87866.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-87866.json"
+        },
+        {
+          "url": "https://hackerone.com/reports/3989514"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87866"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-87866"
+        }
+      ],
+      "published": "2026-10-20T21:17:20+00:00",
+      "updated": "2026-10-29T19:17:27+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92386",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "low"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 4.3,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        1284
+      ],
+      "description": "When writing a long cookie name and value to a Netscape cookie jar, a remote\nHTTP server can make `curl` write a record that exceeds its line-length\nparsing limit. Consequently, any subsequent `curl` invocation reading from\nthat same cookie jar using `--cookie` silently aborts parsing prematurely upon\nencountering the too long line, ignoring all subsequent valid cookies in the\nfile.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92386"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92386"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92386.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92386.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-4hjw-pggv-qwfj"
+        },
+        {
+          "url": "https://hackerone.com/reports/4021979"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92386"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92386"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-29T19:17:29+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92387",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        835
+      ],
+      "description": "By permanently omitting the final control-response line, a malicious FTP,\nIMAP, POP3, or SMTP server can exploit libcurl and completely bypass its\nconfigured transfer timeout mechanism, indefinitely blocking all concurrent\ntransfers bound to the same multi-handle.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92387"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92387"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92387.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92387.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-hq6c-hpx5-v35c"
+        },
+        {
+          "url": "https://hackerone.com/reports/4022003"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92387"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92387"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-29T19:17:29+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92388",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        416
+      ],
+      "description": "When an FTP wildcard `LIST` operation fails, libcurl omits the restoration\npath meant for successful listings, leaving the write callback set to the\ninternal listing parser and the write callback data pointing directly to the\neasy handle. Subsequent reuse of this handle triggers an immediate crash, and\ncloning it via `curl_easy_duphandle()` copies this corrupted state into the\nduplicate. If the original handle is subsequently freed, executing a transfer\non the cloned handle causes a heap use-after-free read against the dangling\nhandle reference; alternatively, reusing the original or cloned handle while\nchanging only  `CURLOPT_WRITEDATA` (and omitting `CURLOPT_WRITEFUNCTION`)\nresults in type confusion, forcing the internal parser to interpret incoming\nserver response bytes into memory at the application-supplied write data\npointer.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92388"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92388"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92388.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92388.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-r22r-3m6c-qv5r"
+        },
+        {
+          "url": "https://hackerone.com/reports/4022070"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92388"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92388"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-30T13:20:53+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92389",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        200
+      ],
+      "description": "libcurl's TFTP state machine fails to validate state transitions against the\nrequested transfer direction, accepting opening server responses for both\nreads and writes interchangeably. A malicious TFTP server can respond to a\ndownload request in a way that forces the client into transmit mode, prompting\nlibcurl to consume and transmit data from the handle's persistent\n`CURLOPT_READDATA` pointer - including data remaining from unrelated prior\noperations, such as an HTTP POST request executed on a reused handle.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92389"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92389"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92389.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92389.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-9rxv-c97x-mrjr"
+        },
+        {
+          "url": "https://hackerone.com/reports/4022568"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92389"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92389"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-30T13:20:53+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92390",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.5,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        73
+      ],
+      "description": "When invoked with `--remote-header-name` (`-J`), curl fails to preserve its\ndocumented anti-clobbering protection if an intermediate 103 Early Hints\nresponse precedes the final HTTP response, or if an `ETag` header is processed\nbefore `Content-Disposition` under `--etag-save`. This flaw allows an HTTP(S)\nserver to overwrite an existing local file specified in the\n`Content-Disposition` header despite the presence of the `-J` non-overwrite\nconstraint.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92390"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92390"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92390.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92390.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-g522-776c-cvvq"
+        },
+        {
+          "url": "https://hackerone.com/reports/4023192"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92390"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92390"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-30T17:17:31+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92391",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        674
+      ],
+      "description": "A deeply nested multipart MIME structure constructed via the public API causes\na stack overflow in libcurl during normal cleanup operations. An excessive\nrecursion depth within `curl_mime_free` leads to unbounded stack frame\nallocation during structure traversal, ultimately crashing the host process.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92391"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92391"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92391.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92391.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-gm44-4wrm-hqf2"
+        },
+        {
+          "url": "https://hackerone.com/reports/4024222"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92391"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92391"
+        }
+      ],
+      "published": "2026-10-20T21:17:21+00:00",
+      "updated": "2026-10-30T17:17:31+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92392",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "alma"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "amazon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "oracle-oval"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "rocky"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "high"
+        }
+      ],
+      "cwes": [
+        416
+      ],
+      "description": "During an upload, curl mishandles HTTP/2 `RST_STREAM` received from the server\n(with reason `HTTP_1_1_REQUIRED` or `REFUSED_STREAM`) leading to a use after\nfree of a `struct Curl_easy` object.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-92392"
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2026/10/18/5"
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2026/10/18/6"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:100685"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:96092"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92392"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2426408"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2427870"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2446448"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2446449"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2446450"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2461202"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2461204"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2461205"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2476979"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496758"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496759"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496760"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496763"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496764"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496765"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496766"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496767"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496768"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496769"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2496771"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2548642"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548642"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92392.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-92392.json"
+        },
+        {
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92392"
+        },
+        {
+          "url": "https://errata.almalinux.org/10/ALSA-2026-100685.html"
+        },
+        {
+          "url": "https://errata.rockylinux.org/RLSA-2026:96092"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-7jvw-75gf-2h34"
+        },
+        {
+          "url": "https://hackerone.com/reports/4030333"
+        },
+        {
+          "url": "https://linux.oracle.com/cve/CVE-2026-92392.html"
+        },
+        {
+          "url": "https://linux.oracle.com/errata/ELSA-2026-96092.html"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92392"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92392"
+        }
+      ],
+      "published": "2026-10-14T08:17:05+00:00",
+      "updated": "2026-10-18T23:16:57+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94265",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "critical"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.1,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        200
+      ],
+      "description": "When processing an HTTP redirect to a URL containing userinfo (a\n`username:password` component), curl might erroneously retain and re-transmit\nthe original host's HTTP Negotiate authentication state. Consequently, a\nmalicious server can trigger a redirect containing arbitrary userinfo to force\ncurl to send a freshly minted Kerberos ticket—generated using the ambient\nidentity of the client process to an untrusted third-party host, effectively\nbypassing the domain-scoping restrictions normally enforced by the absence of\n`--location-trusted`.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-94265"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-94265"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-94265.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-94265.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-qqmr-6r9w-pmx5"
+        },
+        {
+          "url": "https://hackerone.com/reports/4040551"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94265"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-94265"
+        }
+      ],
+      "published": "2026-10-20T21:17:22+00:00",
+      "updated": "2026-10-30T17:17:31+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94266",
+      "source": {
+        "name": "alpine",
+        "url": "https://secdb.alpinelinux.org/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "azure"
+          },
+          "severity": "medium"
+        },
+        {
+          "source": {
+            "name": "julia"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "photon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 3.3,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ubuntu"
+          },
+          "severity": "low"
+        }
+      ],
+      "cwes": [
+        522
+      ],
+      "description": "libcurl could accidentally return a URL for `curl_easy_getinfo()`'s\n`CURLINFO_EFFECTIVE_URL` option containing credentials, even though neither\nthe URL provided to libcurl nor the redirected URL did.",
+      "recommendation": "Upgrade curl to version 8.23.0-r0; Upgrade libcurl to version 8.23.0-r0",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-94266"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-94266"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-94266.html"
+        },
+        {
+          "url": "https://curl.se/docs/CVE-2026-94266.json"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-75f7-vf86-pvgm"
+        },
+        {
+          "url": "https://hackerone.com/reports/4041053"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94266"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-1"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8927-2"
+        },
+        {
+          "url": "https://ubuntu.com/security/notices/USN-8932-1"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-94266"
+        }
+      ],
+      "published": "2026-10-20T21:17:22+00:00",
+      "updated": "2026-10-30T17:17:31+00:00",
+      "affects": [
+        {
+          "ref": "pkg:apk/alpine/curl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "pkg:apk/alpine/libcurl@8.22.0-r0?arch=x86_64&distro=3.24.2",
+          "versions": [
+            {
+              "version": "8.22.0-r0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

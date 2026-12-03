@@ -1,0 +1,35 @@
+ Image ghcr.io/geek-mj/nestmates-devops-api@sha256:7eb76af20e01c7cbbc170564fa903d59c121fa2c80b036665b9c34dd739d3ea7 Pulling 
+ Image ghcr.io/geek-mj/nestmates-devops-proxy@sha256:d27c8888c992fcf6f13c3ae575a12387938e868f761d3f38371185ba3b9f4ff6 Pulling 
+ Image ghcr.io/geek-mj/nestmates-devops-api@sha256:7eb76af20e01c7cbbc170564fa903d59c121fa2c80b036665b9c34dd739d3ea7 Pulled 
+ Image ghcr.io/geek-mj/nestmates-devops-proxy@sha256:d27c8888c992fcf6f13c3ae575a12387938e868f761d3f38371185ba3b9f4ff6 Pulled 
+ Container nestmates-devops-api-1 Recreate 
+ Container nestmates-devops-api-1 Recreated 
+ Container nestmates-devops-proxy-1 Recreate 
+ Container nestmates-devops-proxy-1 Recreated 
+ Container nestmates-devops-api-1 Starting 
+ Container nestmates-devops-api-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Starting 
+ Container nestmates-devops-proxy-1 Started 
+ Container nestmates-devops-proxy-1 Waiting 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Healthy 
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release 4d706c85187321c43bfa40f1b4ecf1fee3bcd769
+PASS Socket.IO polling handshake
+ Container nestmates-devops-api-1 Recreate 
+ Container nestmates-devops-api-1 Recreated 
+ Container nestmates-devops-api-1 Starting 
+ Container nestmates-devops-api-1 Started 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+PASS: synthetic registered account survives API-only recreation and login; MongoDB and proxy IDs unchanged.
+PASS: restored previous immutable release 4d706c85187321c43bfa40f1b4ecf1fee3bcd769

@@ -1,0 +1,37 @@
+captured_at_utc: 2026-12-03T23:16:28Z
+29.9.2
+Docker Compose version v5.6.1
+NAME                       IMAGE                                                                               COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+nestmates-devops-api-1     nestmates-devops-api:db0dcc42a009c8c181f4c6dd7aa52f328da10746                       "docker-entrypoint.s…"   api       About a minute ago   Up About a minute (healthy)   3000/tcp
+nestmates-devops-mongo-1   mongo:8.0@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4   "docker-entrypoint.s…"   mongo     About a minute ago   Up About a minute (healthy)   27017/tcp
+nestmates-devops-proxy-1   nestmates-devops-proxy:db0dcc42a009c8c181f4c6dd7aa52f328da10746                     "/docker-entrypoint.…"   proxy     About a minute ago   Up About a minute (healthy)   127.0.0.1:8081->8080/tcp
+ Container nestmates-devops-proxy-1 Stopping 
+ Container nestmates-devops-proxy-1 Stopped 
+ Container nestmates-devops-mongo-1 Waiting 
+ Container nestmates-devops-mongo-1 Healthy 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Starting 
+ Container nestmates-devops-proxy-1 Started 
+ Container nestmates-devops-api-1 Running 
+ Container nestmates-devops-proxy-1 Running 
+ Container nestmates-devops-mongo-1 Running 
+ Container nestmates-devops-mongo-1 Waiting 
+ Container nestmates-devops-mongo-1 Healthy 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-proxy-1 Waiting 
+ Container nestmates-devops-mongo-1 Waiting 
+ Container nestmates-devops-api-1 Waiting 
+ Container nestmates-devops-api-1 Healthy 
+ Container nestmates-devops-mongo-1 Healthy 
+ Container nestmates-devops-proxy-1 Healthy 
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release db0dcc42a009c8c181f4c6dd7aa52f328da10746
+PASS Socket.IO polling handshake

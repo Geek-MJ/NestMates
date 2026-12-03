@@ -1,0 +1,16 @@
+ Container nestmates-devops-mongo-1 Stopping 
+ Container nestmates-devops-mongo-1 Stopped 
+Injected fault: MongoDB stopped, API remains running
+PASS: liveness 200 and readiness 503 during dependency failure
+ Container nestmates-devops-mongo-1 Starting 
+ Container nestmates-devops-mongo-1 Started 
+PASS / HTTP 200
+PASS /tasks HTTP 200
+PASS /chat HTTP 200
+PASS /healthz HTTP 200
+PASS /readyz HTTP 200
+PASS /api/health HTTP 200
+PASS /version HTTP 200
+PASS release db0dcc42a009c8c181f4c6dd7aa52f328da10746
+PASS Socket.IO polling handshake
+PASS: database restart recovered readiness without API recreation
