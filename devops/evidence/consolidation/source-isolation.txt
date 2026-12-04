@@ -1,9 +1,0 @@
-captured_at_utc: 2026-12-03T23:52:58Z
-Original main: b8558bea28d8bab75762d687bfd097cda27acab5
-Consolidation source: c5caef370c7239fbda7beb619f1b692537bc8cb4
-PASS: existing frontend, server, Node version and original CI are unchanged
-PASS: app.js Docker adaptation matches previously tested bytes: 21b60c0b043c1f3dbfe7073f148f2b258ff1862f04509c52f468088c387e2881
-PASS: config/env.js Docker adaptation matches previously tested bytes: e9197e5de3a39e344eb29b80e351bd4395e52338f75b5b840ee523cc7f6c3d53
-PASS: both relocated Dockerfiles built
-https://nest-mates.vercel.app/: 200
-https://nestmates-api.onrender.com/api/health: 200
