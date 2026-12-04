@@ -17,9 +17,3 @@ npm-debug.log*
 *.key
 credentials.json
 service-account*.json
-
-# Isolated Docker rehearsal
-/devops/secrets/
-/devops/backups/
-/devops/release.env
-/devops/state/

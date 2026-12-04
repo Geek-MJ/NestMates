@@ -1,3 +1,0 @@
-validate	Validate source and Compose model	2026-12-03T23:26:55.3677758Z # tests 100
-validate	Validate source and Compose model	2026-12-03T23:26:55.3678300Z # pass 100
-validate	Validate source and Compose model	2026-12-03T23:26:55.3678560Z # fail 0

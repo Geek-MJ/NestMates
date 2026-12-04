@@ -1,7 +1,0 @@
-captured_at_utc: 2026-12-03T23:22:41Z
-Network isolation and authentication checks
-nc: bad address 'mongo'
-PASS: proxy cannot directly reach private MongoDB
-PASS: API can reach MongoDB
-PASS: unauthenticated database read denied
-PASS: WebSocket upgrade through Nginx
